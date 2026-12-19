@@ -13,29 +13,49 @@
       });
     }
 
-    // 2. Achievements filter tabs (including First-Author sub-filter)
-    const filterBtns = document.querySelectorAll(".filter-btn");
+    // 2. Achievements interactive stat-card toggle filters (none active = show all)
+    const statBtns = document.querySelectorAll(".stat-btn[data-filter]");
     const sections = document.querySelectorAll("[data-category]");
     const journalCards = document.querySelectorAll('[data-category="journals"] .pub-card');
-    if (filterBtns.length && sections.length) {
-      filterBtns.forEach((btn) => {
+    if (statBtns.length && sections.length) {
+      let activeFilter = null;
+
+      const applyFilter = () => {
+        statBtns.forEach((b) => {
+          const isOn = b.dataset.filter === activeFilter;
+          b.classList.toggle("active", isOn);
+          b.setAttribute("aria-pressed", String(isOn));
+        });
+
+        sections.forEach((sec) => {
+          const cat = sec.dataset.category;
+          const show =
+            !activeFilter ||
+            cat === activeFilter ||
+            ((activeFilter === "first-author" || activeFilter === "front-cover") && cat === "journals");
+          sec.classList.toggle("hidden-section", !show);
+        });
+
+        journalCards.forEach((card) => {
+          let showCard = true;
+          if (activeFilter === "first-author") {
+            showCard = card.dataset.firstAuthor === "true";
+          } else if (activeFilter === "front-cover") {
+            showCard = card.dataset.frontCover === "true";
+          }
+          card.classList.toggle("hidden-section", !showCard);
+        });
+      };
+
+      statBtns.forEach((btn) => {
         btn.addEventListener("click", () => {
-          const target = btn.dataset.filter;
-          filterBtns.forEach((b) => b.classList.remove("active"));
-          btn.classList.add("active");
-          sections.forEach((sec) => {
-            const show =
-              target === "all" ||
-              sec.dataset.category === target ||
-              (target === "first-author" && sec.dataset.category === "journals");
-            sec.classList.toggle("hidden-section", !show);
-          });
-          journalCards.forEach((card) => {
-            const showCard = target !== "first-author" || card.dataset.firstAuthor === "true";
-            card.classList.toggle("hidden-section", !showCard);
-          });
+          const next = btn.dataset.filter;
+          activeFilter = activeFilter === next ? null : next;
+          applyFilter();
         });
       });
+
+      applyFilter();
     }
 
     // 3. BibTeX toggle & copy

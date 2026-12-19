@@ -7,7 +7,7 @@
   <meta name="description" content="Publications, conference presentations, patents, research activities, and honors of Jiwon Kang (KAIST EE)." />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="assets/css/style.css?v=20261220-15" />
+  <link rel="stylesheet" href="assets/css/style.css?v=20261220-16" />
 </head>
 <body>
   <div class="top-accent-bar"></div>
@@ -29,40 +29,32 @@
   <main class="container">
     <section class="page-hero">
       <h1 class="page-title">Achievements</h1>
-      <p class="page-lead">Peer-reviewed journal articles, conference proceedings &amp; presentations, and patent. (<sup>†</sup> Equal contribution · <sup>*</sup> Corresponding author)</p>
+      <p class="page-lead">Peer-reviewed journal articles, conference proceedings &amp; presentations, and patent.</p>
+      <p class="page-note"><em>Note:</em> <sup>†</sup> Equal contribution &nbsp;&middot;&nbsp; <sup>*</sup> Corresponding author</p>
     </section>
 
-    <!-- Impact metrics -->
-    <div class="stats-strip">
-      <div class="stat-box">
+    <!-- Interactive stat filter buttons (click to filter; click again to show all) -->
+    <div class="stats-strip" role="group" aria-label="Filter achievements by category">
+      <button class="stat-btn" type="button" data-filter="journals" aria-pressed="false">
         <div class="stat-num">8</div>
         <div class="stat-label">Journal Papers</div>
-      </div>
-      <div class="stat-box">
+      </button>
+      <button class="stat-btn" type="button" data-filter="first-author" aria-pressed="false">
         <div class="stat-num">3</div>
         <div class="stat-label">First-Author Papers</div>
-      </div>
-      <div class="stat-box">
+      </button>
+      <button class="stat-btn" type="button" data-filter="front-cover" aria-pressed="false">
         <div class="stat-num">3</div>
         <div class="stat-label">Front Covers</div>
-      </div>
-      <div class="stat-box">
+      </button>
+      <button class="stat-btn" type="button" data-filter="conferences" aria-pressed="false">
         <div class="stat-num">9</div>
         <div class="stat-label">Presentations</div>
-      </div>
-      <div class="stat-box">
+      </button>
+      <button class="stat-btn" type="button" data-filter="patents" aria-pressed="false">
         <div class="stat-num">1</div>
         <div class="stat-label">Patent</div>
-      </div>
-    </div>
-
-    <!-- Category filters -->
-    <div class="filter-bar" role="tablist" aria-label="Filter achievements">
-      <button class="filter-btn active" type="button" data-filter="all">All</button>
-      <button class="filter-btn" type="button" data-filter="first-author">First-Author Journals (3)</button>
-      <button class="filter-btn" type="button" data-filter="journals">All Journals (8)</button>
-      <button class="filter-btn" type="button" data-filter="conferences">Presentations (9)</button>
-      <button class="filter-btn" type="button" data-filter="patents">Patents (1)</button>
+      </button>
     </div>
 
     <!-- Journal Articles -->
@@ -74,7 +66,7 @@
 
       <div class="pub-list">
         <!-- 8. ACS Photonics 2026 -->
-        <article class="pub-card" data-first-author="true">
+        <article class="pub-card" data-first-author="true" data-front-cover="true">
           <div class="pub-thumb-wrap cover-portrait" data-lightbox data-caption="Front Cover of ACS Photonics (2026, draft) — Broadband optical characterization of tetragonal barium titanate">
             <img class="pub-thumb" src="assets/img/papers/acs_photonics_2026.jpg" alt="ACS Photonics 2026 Front Cover" />
           </div>
@@ -97,8 +89,8 @@
               <a class="action-chip" href="https://youtu.be/hsA8BlX6tz8" target="_blank" rel="noopener">Presentation</a>
               <span class="ri-group">
                 <span class="ri-label">RefractiveIndex.INFO:</span>
-                <a class="ri-link" href="https://refractiveindex.info/?shelf=main&book=BaTiO3&page=Kang-o" target="_blank" rel="noopener">n<sub>o</sub></a>
-                <a class="ri-link" href="https://refractiveindex.info/?shelf=main&book=BaTiO3&page=Kang-e" target="_blank" rel="noopener">n<sub>e</sub></a>
+                <a class="ri-link" href="https://refractiveindex.info/?shelf=main&book=BaTiO3&page=Kang-o" target="_blank" rel="noopener"><em>n</em><sub>o</sub></a>
+                <a class="ri-link" href="https://refractiveindex.info/?shelf=main&book=BaTiO3&page=Kang-e" target="_blank" rel="noopener"><em>n</em><sub>e</sub></a>
               </span>
               <button class="action-chip" type="button" data-bib-toggle="bib-acs2026">BibTeX</button>
             </div>
@@ -151,7 +143,7 @@
         </article>
 
         <!-- 6. Sci. Adv. 2024 -->
-        <article class="pub-card">
+        <article class="pub-card" data-front-cover="true">
           <div class="pub-thumb-wrap cover-portrait" data-lightbox data-caption="Front Cover of Science Advances, Vol. 10, eadp2809 (2024)">
             <img class="pub-thumb" src="assets/img/papers/sci_adv_2024.jpg" alt="Science Advances 2024 Front Cover" />
           </div>
@@ -335,7 +327,7 @@
         </article>
 
         <!-- 1. Adv. Mater. 2022 -->
-        <article class="pub-card">
+        <article class="pub-card" data-front-cover="true">
           <div class="pub-thumb-wrap cover-portrait" data-lightbox data-caption="Front Cover of Advanced Materials, Vol. 34, 2110003 (2022)">
             <img class="pub-thumb" src="assets/img/papers/adv_mater_2022.jpg" alt="Advanced Materials 2022 Front Cover" />
           </div>
@@ -545,6 +537,6 @@
     </div>
   </div>
 
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=20261220-16"></script>
 </body>
 </html>
