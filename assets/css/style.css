@@ -118,29 +118,30 @@ a:hover {
 }
 
 .brand {
-  font-family: var(--font-sans);
-  font-size: 1.62rem;
-  font-weight: 700;
-  color: var(--text);
-  letter-spacing: 0.04em;
   display: inline-flex;
-  align-items: baseline;
-  white-space: nowrap;
-}
-
-.brand .sc {
-  font-size: 0.74em;
-  font-weight: 600;
-  letter-spacing: 0.09em;
-}
-
-.brand .brand-gap {
-  display: inline-block;
-  width: 0.36em;
+  align-items: center;
+  text-decoration: none;
+  flex-shrink: 0;
+  transition: transform 0.18s ease, filter 0.18s ease;
 }
 
 .brand:hover {
-  color: var(--accent);
+  transform: translateY(-1px);
+  filter: brightness(1.08);
+}
+
+.brand-signature {
+  display: block;
+  width: 150px;
+  height: 56px;
+  margin: -8px 0;
+  background: linear-gradient(120deg, #0f172a 0%, #0f4c81 62%, #0d9488 100%);
+  -webkit-mask: url("../img/signature_mask.png") no-repeat left center / contain;
+  mask: url("../img/signature_mask.png") no-repeat left center / contain;
+}
+
+[data-theme="dark"] .brand-signature {
+  background: linear-gradient(120deg, #f8fafc 0%, #38bdf8 62%, #2dd4bf 100%);
 }
 
 .nav-links {
@@ -1482,6 +1483,11 @@ a:hover {
   }
   .nav-inner {
     padding: 0.7rem 1rem;
+  }
+  .brand-signature {
+    width: 122px;
+    height: 46px;
+    margin: -6px 0;
   }
   .nav-links a {
     padding: 0.35rem 0.55rem;
