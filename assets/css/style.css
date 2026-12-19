@@ -262,11 +262,11 @@ a:hover {
   font-size: 1.04rem;
 }
 
-/* Hero Profile Card (Main) */
+/* Hero Profile Card (Main) — Text left, Photo right */
 .hero-grid {
   display: grid;
-  grid-template-columns: 235px 1fr;
-  gap: 2.2rem;
+  grid-template-columns: 1fr 245px;
+  gap: 2.3rem;
   align-items: center;
 }
 
@@ -276,11 +276,11 @@ a:hover {
 
 .hero-photo {
   width: 100%;
-  aspect-ratio: 4 / 4.6;
+  aspect-ratio: 4 / 4.65;
   object-fit: cover;
   border-radius: 16px;
   border: 1px solid var(--border);
-  box-shadow: var(--shadow-sm);
+  box-shadow: var(--shadow-md);
   display: block;
 }
 
@@ -351,13 +351,40 @@ a:hover {
   font-weight: 600;
 }
 
-.quick-links {
+.hero-actions {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.48rem;
-  width: 100%;
-  margin-top: 1.2rem;
+  gap: 1rem;
+  margin-top: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.social-icon-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-secondary);
+  transition: all 0.18s ease;
+}
+
+.icon-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(15, 76, 129, 0.14);
 }
 
 .pill-link {
@@ -462,21 +489,36 @@ a:hover {
 .cta-button {
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
-  padding: 0.56rem 1.15rem;
+  justify-content: center;
+  gap: 0.48rem;
+  padding: 0.52rem 1.12rem;
   border-radius: 999px;
   background: linear-gradient(135deg, #0f4c81 0%, #0d9488 100%);
   color: #ffffff;
-  font-size: 0.92rem;
+  font-size: 0.91rem;
   font-weight: 600;
+  white-space: nowrap;
   box-shadow: 0 4px 14px rgba(15, 76, 129, 0.22);
-  transition: transform 0.18s ease, box-shadow 0.18s ease, opacity 0.18s ease;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
 }
 
 .cta-button:hover {
   color: #ffffff;
-  transform: translateY(-1px);
-  box-shadow: 0 7px 20px rgba(15, 76, 129, 0.3);
+  transform: translateY(-1.5px);
+  box-shadow: 0 8px 22px rgba(15, 76, 129, 0.32);
+  filter: brightness(1.04);
+}
+
+.cta-button.cta-sm {
+  padding: 0.44rem 0.96rem;
+  font-size: 0.87rem;
+}
+
+.cta-button.cta-lg {
+  padding: 0.72rem 1.45rem;
+  font-size: 1rem;
+  font-weight: 650;
+  box-shadow: 0 6px 20px rgba(15, 76, 129, 0.28);
 }
 
 .cta-button .cta-arrow {
@@ -1284,6 +1326,9 @@ a:hover {
   .hero-grid {
     grid-template-columns: 1fr;
     gap: 1.4rem;
+  }
+  .hero-photo-wrap {
+    order: -1;
   }
   .hero-photo {
     max-width: 210px;
