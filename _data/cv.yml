@@ -1,0 +1,211 @@
+cv:
+  name: Jiwon Kang
+  label: Ph.D. Candidate, School of Electrical Engineering, KAIST
+  email: jwkang@kaist.ac.kr
+  phone: "+82-42-350-7539"
+  location: Daejeon, Republic of Korea
+  image: ""
+  summary: >
+    Ph.D. Candidate in the School of Electrical Engineering at KAIST (Nano Optics Lab, JLAB),
+    advised by Prof. Min Seok Jang. Research focuses on electrically tunable mid-infrared metasurfaces
+    for complex-amplitude modulation, optical characterization of advanced materials, algorithmic/AI-driven
+    nanophotonic design, and multifunctional nanophotonic devices.
+
+  social_networks:
+    - network: ORCID
+      username: 0000-0003-2414-6963
+    - network: GitHub
+      username: jwkang97
+    - network: LinkedIn
+      username: jiwon-kang-60b577211
+
+  address:
+    street: E3-2 Room 2232, 291 Daehak-ro, Yuseong-gu
+    city: Daejeon
+    postalCode: "34141"
+    countryCode: KR
+
+  sections:
+    Education:
+      - institution: Korea Advanced Institute of Science and Technology (KAIST)
+        location: Daejeon, Korea
+        url: https://www.kaist.ac.kr/
+        area: Electrical Engineering
+        studyType: Ph.D. Candidate
+        start_date: 2023-08
+        end_date: present
+        highlights:
+          - "Advisor: Prof. Min Seok Jang (Nano Optics Laboratory, JLAB)"
+
+      - institution: Gwangju Institute of Science and Technology (GIST)
+        location: Gwangju, Korea
+        area: Electrical Engineering and Computer Science
+        studyType: M.S.
+        start_date: 2021-09
+        end_date: 2023-08
+        highlights:
+          - "Advisor: Prof. Young Min Song"
+          - 'Thesis: "Facile quantification of nanosized bioparticles in bright-field micrographs of Gires–Tournois biosensor using deep learning"'
+
+      - institution: Soongsil University
+        location: Seoul, Korea
+        area: Electronic Engineering
+        studyType: B.S. (Salutatorian, Summa Cum Laude)
+        end_date: 2021-08
+        highlights:
+          - "Salutatorian, Summa Cum Laude (2021)"
+          - "Completed military service in the Republic of Korea Army (Sep. 2016 – Jun. 2018)"
+
+    Experience:
+      - company: Korea Advanced Institute of Science and Technology (KAIST)
+        position: Graduate Research Assistant, School of Electrical Engineering
+        location: Daejeon, Korea
+        start_date: 2023-08
+        end_date: present
+        highlights:
+          - "Advisor: Prof. Min Seok Jang"
+          - "BaTiO3-based active metasurface for mid-infrared complex-amplitude modulation (Aug. 2024 – Present)"
+          - "Ion-gel-gated dual-channel graphene nanoribbon metasurfaces for mid-infrared complex-amplitude modulation (Sep. 2023 – Present)"
+
+      - company: California Institute of Technology (Caltech)
+        position: Visiting Student Researcher, Applied Physics and Materials Science
+        location: Pasadena, CA, USA
+        start_date: 2024-08
+        end_date: 2025-02
+        highlights:
+          - "Advisor: Prof. Harry A. Atwater"
+          - "Broadband optical characterization of tetragonal barium titanate via Mueller-matrix spectroscopic ellipsometry"
+
+      - company: Gwangju Institute of Science and Technology (GIST)
+        position: Graduate & Undergraduate Research Assistant, School of EECS
+        location: Gwangju, Korea
+        start_date: 2021-03
+        end_date: 2023-08
+        highlights:
+          - "Advisor: Prof. Young Min Song"
+          - "Graduate Research Assistant (Sep. 2021 – Aug. 2023); Undergraduate Research Assistant (Mar. 2021 – Aug. 2021)"
+          - "Led DeepGT project (deep learning-based quantification of nanosized bioparticles in Gires–Tournois biosensors) and contributed to feline eye-inspired artificial vision camera"
+
+      - company: Pohang University of Science and Technology (POSTECH)
+        position: Undergraduate Research Assistant, Electrical Engineering
+        location: Pohang, Korea
+        start_date: 2021-01
+        end_date: 2021-02
+        highlights:
+          - "Advisor: Prof. Yoonyoung Chung"
+          - "Contributing researcher on wearable neck microphone for continuous voice monitoring (IEEE EMBC 2021)"
+
+    Awards:
+      - title: Ph.D. Fellowship
+        date: 2024-09
+        awarder: National Research Foundation of Korea (NRF)
+        summary: 'Sep. 2024 – Aug. 2026. Project: "Active metasurface using ion-gel based multi-finger graphene nanoribbons dual-channel for mid-infrared complex modulation"'
+
+      - title: Excellent Student Thesis Award
+        date: 2026-05
+        awarder: Advanced Lasers and Their Applications (ALTA 2026)
+        summary: '"Complex refractive index of tetragonal barium titanate from ultraviolet to far-infrared"'
+
+      - title: Excellent Poster Award
+        date: 2022-12
+        awarder: School of Electrical Engineering and Computer Science, GIST
+        summary: '"Quantitative detection of minuscule bioparticles in bright-field micrograph via learning-based algorithm"'
+
+      - title: Excellent Thesis Award
+        date: 2022-12
+        awarder: 2022 Photonics Conference
+        summary: '"Quantitative detection of minuscule bioparticles in bright-field micrograph via learning-based algorithm"'
+
+      - title: Excellent Poster Award
+        date: 2021-12
+        awarder: School of Electrical Engineering and Computer Science, GIST
+        summary: '"Label-free colorimetric SARS-CoV-2 immunosensor based on thin-film"'
+
+      - title: Summa Cum Laude
+        date: 2021-08
+        awarder: Soongsil University
+        summary: "Graduated as Salutatorian in Electronic Engineering"
+
+      - title: Baek-Ma Academic Excellence Scholarship
+        date: 2019
+        awarder: Soongsil University
+
+    Projects:
+      - name: BaTiO3-based active metasurface for mid-infrared complex-amplitude modulation
+        start_date: 2024-08
+        end_date: present
+        summary: Leading the overall project including broadband optical characterization, nanofabrication, and design of the active metasurface.
+
+      - name: Ion-gel-gated dual-channel graphene nanoribbon metasurfaces for mid-infrared complex-amplitude modulation
+        start_date: 2023-09
+        end_date: present
+        summary: Leading the overall project including electromagnetic design, nanofabrication, and optical demonstration of dual-channel mid-IR complex-amplitude modulation.
+
+      - name: "DeepGT: deep learning-based quantification of nanosized bioparticles in bright-field micrographs of Gires–Tournois biosensor"
+        start_date: 2021-09
+        end_date: 2023-08
+        summary: Led the overall project (design, fabrication, and analysis of Gires–Tournois resonators for detecting nanoscale bioparticles). Supported by NRF of Korea, ITC-IPAC, and the US Army Research Office.
+
+      - name: Feline eye-inspired artificial vision camera
+        start_date: 2021-03
+        end_date: 2021-06
+        summary: Contributing researcher (co-author, Science Advances 2024 Front Cover).
+
+      - name: Wearable neck microphone for continuous voice monitoring
+        start_date: 2021-01
+        end_date: 2021-02
+        summary: Contributing researcher (co-author, IEEE EMBC 2021).
+
+    Skills:
+      - name: Computation & Electromagnetic Simulation
+        icon: fa-solid fa-code
+        keywords: "MATLAB (advanced), Python (advanced), Mathematica (intermediate), FDTD, FEM, RCWA, Ansys Lumerical, Synopsys RSoft, COMSOL Multiphysics, MEEP, Reticolo, MEENT"
+
+      - name: Nanofabrication
+        icon: fa-solid fa-microchip
+        keywords: "E-beam lithography, Maskless lithography, Photolithography, PECVD, Thermal/E-beam evaporation, RF magnetron sputtering (in-situ ellipsometry), Wet thermal oxidation, RTA, Wet etching, RIE, ICP-RIE, Wafer lapping/polishing, Wafer dicing, Wire bonding"
+
+      - name: Characterization & Metrology
+        icon: fa-solid fa-microscope
+        keywords: "SEM, TEM, AFM, s-SNOM, Surface profilometry, Mueller-matrix spectroscopic ellipsometry, UV–Vis–NIR spectrophotometry, FTIR, In-situ thin-film reflectance, XRD, EBSD, Raman microscopy, Water contact angle, Humidity & chemical gas sensing"
+
+    Volunteer:
+      - company: School of Electrical Engineering, KAIST
+        position: Teaching Assistant — EE204 Electromagnetics I
+        location: Daejeon, Korea
+        start_date: 2023-09
+        end_date: 2026-12
+        summary: "5 semesters: Fall 2023, Spring 2025, Fall 2025, Spring 2026, Fall 2026"
+
+      - company: School of Electrical Engineering, KAIST
+        position: Teaching Assistant — EE485 My EE I
+        location: Daejeon, Korea
+        start_date: 2024-03
+        end_date: 2024-06
+        summary: "Spring 2024"
+
+      - company: IOP Publishing
+        position: Peer Reviewer — Nanotechnology
+        summary: "Journal manuscript referee"
+
+    Interests:
+      - name: Research Interests
+        icon: fa-solid fa-atom
+        keywords: "Electrically tunable mid-IR metasurfaces, Complex-amplitude modulation, Broadband optical characterization, Algorithmic & AI-driven nanophotonic design, Multifunctional nanophotonic devices"
+
+    References:
+      - name: Prof. Min Seok Jang
+        icon: fa-solid fa-university
+        reference: School of Electrical Engineering, Korea Advanced Institute of Science and Technology (KAIST)
+
+      - name: Prof. Young Min Song
+        icon: fa-solid fa-university
+        reference: School of Electrical Engineering, Korea Advanced Institute of Science and Technology (KAIST)
+
+      - name: Prof. Harry A. Atwater
+        icon: fa-solid fa-university
+        reference: Department of Applied Physics and Materials Science, California Institute of Technology (Caltech)
+
+      - name: Prof. Yoonyoung Chung
+        icon: fa-solid fa-university
+        reference: Department of Electrical Engineering, Pohang University of Science and Technology (POSTECH)
