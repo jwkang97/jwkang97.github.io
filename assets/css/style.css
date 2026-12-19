@@ -913,6 +913,44 @@ a:hover {
   background: var(--accent-soft);
 }
 
+.ri-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.79rem;
+  padding: 0.22rem 0.55rem 0.22rem 0.68rem;
+  border-radius: 7px;
+  border: 1px solid rgba(45, 212, 191, 0.32);
+  background: rgba(45, 212, 191, 0.08);
+  color: var(--text-secondary);
+}
+
+.ri-label {
+  font-weight: 600;
+  color: var(--teal);
+  letter-spacing: -0.01em;
+}
+
+.ri-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.08rem 0.44rem;
+  border-radius: 5px;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  color: var(--text);
+  font-weight: 700;
+  font-size: 0.78rem;
+  transition: all 0.15s ease;
+}
+
+.ri-link:hover {
+  border-color: var(--teal);
+  color: var(--teal);
+  background: rgba(45, 212, 191, 0.14);
+}
+
 .bibtex-box {
   display: none;
   margin-top: 0.75rem;
@@ -1401,38 +1439,120 @@ a:hover {
 
 /* Responsive */
 @media (max-width: 760px) {
+  body {
+    font-size: 15.5px;
+  }
+  .container {
+    padding: 1.35rem 0.95rem 2.6rem;
+  }
+  .nav-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.55rem;
+    padding: 0.7rem 0.95rem 0.6rem;
+  }
+  .brand-signature {
+    width: 126px;
+    height: 46px;
+    margin: -6px 0;
+  }
+  .nav-links {
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 0.2rem;
+    padding-bottom: 0.1rem;
+  }
+  .nav-links::-webkit-scrollbar {
+    display: none;
+  }
+  .nav-links a {
+    padding: 0.36rem 0.68rem;
+    font-size: 0.89rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .card {
+    padding: 1.35rem 1.1rem;
+    border-radius: 15px;
+    margin-bottom: 1.15rem;
+  }
   .hero-grid {
     grid-template-columns: 1fr;
-    gap: 1.4rem;
+    gap: 1.25rem;
   }
   .hero-photo-wrap {
     order: -1;
   }
   .hero-photo {
-    max-width: 210px;
+    max-width: 185px;
     margin: 0 auto;
+  }
+  .hero-top-bar {
+    gap: 0.55rem;
+  }
+  .hero-name {
+    font-size: 1.9rem;
+  }
+  .hero-icon-btn {
+    width: 32px;
+    height: 32px;
+  }
+  .page-title {
+    font-size: 1.75rem;
+  }
+  .section-title {
+    font-size: 1.32rem;
+  }
+  .section-header {
+    gap: 0.6rem;
+    margin-bottom: 1rem;
   }
   .focus-list, .two-col-grid {
     grid-template-columns: 1fr;
   }
-  .quick-links {
-    flex-wrap: wrap;
-    justify-content: flex-start;
+  .focus-item {
+    padding: 0.82rem 0.9rem;
   }
-  .pill-link {
-    flex: 0 1 auto;
+  .news-item {
+    grid-template-columns: 1fr;
+    gap: 0.16rem;
+    padding: 0.68rem 0;
   }
-  .research-body, .research-refs {
-    padding-left: 0;
+  .news-date {
+    font-size: 0.82rem;
+    color: var(--accent);
   }
   .pub-card {
     grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1.15rem;
   }
   .pub-thumb-wrap.cover-portrait {
-    max-width: 170px;
+    max-width: 175px;
   }
   .stats-strip {
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.55rem;
+  }
+  .stat-box {
+    flex: 1 1 29%;
+    min-width: 96px;
+    padding: 0.78rem 0.55rem;
+  }
+  .stat-num {
+    font-size: 1.5rem;
+  }
+  .filter-bar {
+    gap: 0.38rem;
+  }
+  .filter-btn {
+    padding: 0.38rem 0.76rem;
+    font-size: 0.82rem;
   }
   .conf-item {
     grid-template-columns: 1fr;
@@ -1440,20 +1560,39 @@ a:hover {
   }
   .entry-head {
     grid-template-columns: 1fr;
+    gap: 0.25rem;
   }
-  .card {
-    padding: 1.4rem 1.25rem;
+  .date-pill {
+    justify-self: start;
   }
-  .nav-inner {
-    padding: 0.7rem 1rem;
+  .research-heading {
+    font-size: 1.18rem;
   }
-  .brand-signature {
-    width: 122px;
-    height: 46px;
-    margin: -6px 0;
+  .research-body, .research-refs {
+    padding-left: 0;
   }
-  .nav-links a {
-    padding: 0.35rem 0.55rem;
-    font-size: 0.86rem;
+  .cta-button.cta-lg {
+    width: 100%;
+    padding: 0.68rem 1.15rem;
+  }
+  .map-frame {
+    height: 250px;
+  }
+  .lightbox {
+    padding: 0.75rem;
+  }
+  .lightbox-inner {
+    padding: 0.75rem;
+  }
+  .lightbox-inner img {
+    max-height: 74vh;
+  }
+  .site-footer {
+    justify-content: center;
+    text-align: center;
+    padding: 1.25rem 0.95rem 2.2rem;
+  }
+  .footer-meta, .footer-icons {
+    justify-content: center;
   }
 }
