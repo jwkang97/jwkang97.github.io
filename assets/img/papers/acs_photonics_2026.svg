@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b192c"/>
+      <stop offset="100%" stop-color="#173a5e"/>
+    </linearGradient>
+    <linearGradient id="spec1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="35%" stop-color="#38bdf8"/>
+      <stop offset="70%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="240" rx="12" fill="url(#bg1)"/>
+  <g opacity="0.16" stroke="#94a3b8" stroke-width="1">
+    <line x1="36" y1="52" x2="324" y2="52"/>
+    <line x1="36" y1="96" x2="324" y2="96"/>
+    <line x1="36" y1="140" x2="324" y2="140"/>
+    <line x1="36" y1="184" x2="324" y2="184"/>
+  </g>
+  <path d="M40 165 C90 158, 125 130, 165 134 C205 138, 225 68, 255 110 C280 146, 300 92, 322 104" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M40 176 C95 170, 130 146, 172 150 C215 154, 236 92, 266 130 C288 158, 304 118, 322 126" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round"/>
+  <rect x="36" y="196" width="288" height="6" rx="3" fill="url(#spec1)"/>
+  <text x="36" y="34" fill="#e2e8f0" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700">BaTiO₃ Mueller-Matrix Ellipsometry</text>
+  <text x="36" y="218" fill="#cbd5e1" font-family="JetBrains Mono, monospace" font-size="10">UV</text>
+  <text x="164" y="218" fill="#cbd5e1" font-family="JetBrains Mono, monospace" font-size="10">Mid-IR</text>
+  <text x="302" y="218" fill="#cbd5e1" font-family="JetBrains Mono, monospace" font-size="10">FIR</text>
+  <text x="242" y="70" fill="#38bdf8" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600">nₒ(λ)</text>
+  <text x="278" y="156" fill="#f59e0b" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600">nₑ(λ)</text>
+  <rect x="248" y="18" width="84" height="20" rx="10" fill="#f59e0b" fill-opacity="0.22" stroke="#fbbf24" stroke-width="1"/>
+  <text x="290" y="31" text-anchor="middle" fill="#fde68a" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="700">FRONT COVER</text>
+</svg>
