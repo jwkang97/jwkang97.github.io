@@ -82,6 +82,7 @@
     const lightbox = document.getElementById("lightbox");
     const lbImg = document.getElementById("lightbox-img");
     const lbCap = document.getElementById("lightbox-caption");
+    const lbClose = document.getElementById("lightbox-close");
     if (lightbox && lbImg && lbCap) {
       document.querySelectorAll("[data-lightbox]").forEach((trigger) => {
         trigger.addEventListener("click", () => {
@@ -93,6 +94,9 @@
           lightbox.classList.add("open");
         });
       });
+      if (lbClose) {
+        lbClose.addEventListener("click", () => lightbox.classList.remove("open"));
+      }
       lightbox.addEventListener("click", (e) => {
         if (e.target === lightbox) lightbox.classList.remove("open");
       });

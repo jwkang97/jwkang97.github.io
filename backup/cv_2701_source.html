@@ -1,0 +1,613 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Jiwon Kang — Curriculum Vitae (2701)</title>
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>
+    @page {
+      size: A4;
+      margin: 16mm 17mm 16mm 17mm;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      margin: 0;
+      color: #111827;
+      font-size: 9.3pt;
+      line-height: 1.44;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    a {
+      color: #0f4c81;
+      text-decoration: none;
+    }
+
+    .updated {
+      text-align: right;
+      font-size: 7.8pt;
+      color: #6b7280;
+      margin-bottom: 4px;
+    }
+
+    .cv-header {
+      text-align: center;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1.5px solid #0f4c81;
+    }
+
+    .cv-name {
+      font-size: 20pt;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #0f172a;
+      margin: 0 0 3px;
+    }
+
+    .cv-name .sc {
+      font-size: 0.72em;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+    }
+
+    .cv-sub {
+      font-size: 9.8pt;
+      color: #334155;
+      margin: 0 0 3px;
+      font-weight: 500;
+    }
+
+    .cv-addr {
+      font-size: 8.4pt;
+      color: #475569;
+      margin: 0 0 5px;
+    }
+
+    .cv-links {
+      font-size: 8.5pt;
+      color: #334155;
+    }
+
+    .cv-links a {
+      font-weight: 500;
+    }
+
+    .sep {
+      margin: 0 6px;
+      color: #94a3b8;
+    }
+
+    h2 {
+      font-size: 10.6pt;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #0f4c81;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 2.5px;
+      margin: 13px 0 6px;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .entry {
+      margin-bottom: 6.5px;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .entry-title {
+      font-weight: 700;
+      color: #0f172a;
+      font-size: 9.4pt;
+    }
+
+    .entry-date {
+      font-size: 8.5pt;
+      color: #475569;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+      font-weight: 500;
+    }
+
+    .entry-sub {
+      font-size: 8.9pt;
+      color: #334155;
+      margin-top: 1px;
+    }
+
+    .entry-loc {
+      font-size: 8.3pt;
+      color: #64748b;
+      font-style: italic;
+      white-space: nowrap;
+    }
+
+    .entry-note {
+      font-size: 8.5pt;
+      color: #475569;
+      margin-top: 1.5px;
+    }
+
+    ul.clean {
+      margin: 3px 0 4px;
+      padding-left: 16px;
+    }
+
+    ul.clean li {
+      margin-bottom: 2.5px;
+      color: #1f2937;
+    }
+
+    .legend {
+      font-size: 8pt;
+      color: #64748b;
+      margin: -2px 0 5px;
+    }
+
+    .pub-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .pub-table td {
+      vertical-align: top;
+      padding: 2.5px 0 4.5px;
+      font-size: 8.85pt;
+      line-height: 1.42;
+    }
+
+    .pub-num {
+      width: 22px;
+      font-weight: 600;
+      color: #475569;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .badge-cover {
+      color: #0f4c81;
+      font-weight: 700;
+    }
+
+    .skill-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .skill-table td {
+      vertical-align: top;
+      padding: 2.5px 0 4px;
+      font-size: 8.8pt;
+    }
+
+    .skill-label {
+      width: 118px;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .cover-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 6px;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .cover-item {
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 7px;
+      text-align: center;
+      background: #f8fafc;
+    }
+
+    .cover-item img {
+      height: 126px;
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+      border-radius: 3px;
+      display: block;
+      margin: 0 auto 5px;
+    }
+
+    .cover-cap {
+      font-size: 7.7pt;
+      color: #334155;
+      line-height: 1.32;
+    }
+
+    .ref-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px 18px;
+      margin-top: 4px;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .ref-box {
+      font-size: 8.7pt;
+    }
+
+    .ref-name {
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .ref-affil {
+      color: #475569;
+      font-size: 8.3pt;
+    }
+
+    .page-break {
+      page-break-before: always;
+      break-before: page;
+    }
+  </style>
+</head>
+<body>
+  <div class="updated">Last updated: January 2027</div>
+
+  <header class="cv-header">
+    <h1 class="cv-name">J<span class="sc">IWON</span> K<span class="sc">ANG</span></h1>
+    <div class="cv-sub">Ph.D. Candidate, School of Electrical Engineering, KAIST</div>
+    <div class="cv-addr">E3-2 Room 2232, 291 Daehak-ro, Yuseong-gu, Daejeon 34141, Republic of Korea</div>
+    <div class="cv-links">
+      <a href="mailto:jwkang@kaist.ac.kr">jwkang@kaist.ac.kr</a>
+      <span class="sep">·</span><a href="https://jwkang97.github.io">Personal Homepage</a>
+      <span class="sep">·</span><a href="https://scholar.google.com/citations?user=AZSaCI0AAAAJ">Google Scholar</a>
+      <span class="sep">·</span><a href="https://www.linkedin.com/in/jiwon-kang-60b577211/">LinkedIn</a>
+      <span class="sep">·</span><a href="https://orcid.org/0000-0003-2414-6963">ORCID</a>
+    </div>
+  </header>
+
+  <h2>Research Interests</h2>
+  <ul class="clean">
+    <li><strong>Electrically tunable active metasurfaces</strong> leveraging the Pockels effect in BaTiO₃ or graphene plasmonics for mid-infrared wavefront modulation</li>
+    <li><strong>From design to realization</strong>: algorithmic and AI-driven inverse design integrated with cleanroom nanofabrication and optical metrology</li>
+    <li><strong>Multifunctional nanophotonic devices</strong> demonstrating compact, scalable optical architectures for real-world applications</li>
+    <li><strong>Pioneering advanced optical materials</strong> via broadband and anisotropic optical characterization from ultraviolet to infrared</li>
+  </ul>
+
+  <h2>Education</h2>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">Korea Advanced Institute of Science and Technology (KAIST)</span>
+      <span class="entry-date">Aug. 2023 – Present</span>
+    </div>
+    <div class="row">
+      <span class="entry-sub"><em>Ph.D. Candidate in Electrical Engineering</em> · Advisor: Prof. Min Seok Jang (<a href="https://janglab.org/team.html">JLAB</a>)</span>
+      <span class="entry-loc">Daejeon, Korea</span>
+    </div>
+  </div>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">Gwangju Institute of Science and Technology (GIST)</span>
+      <span class="entry-date">Aug. 2023</span>
+    </div>
+    <div class="row">
+      <span class="entry-sub"><em>M.S. in Electrical Engineering and Computer Science</em></span>
+      <span class="entry-loc">Gwangju, Korea</span>
+    </div>
+    <div class="entry-note">Thesis: “Facile quantification of nanosized bioparticles in bright-field micrographs of Gires–Tournois biosensor using deep learning”</div>
+  </div>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">Soongsil University</span>
+      <span class="entry-date">Aug. 2021</span>
+    </div>
+    <div class="row">
+      <span class="entry-sub"><em>B.S. in Electronic Engineering</em>, Salutatorian (Summa Cum Laude)</span>
+      <span class="entry-loc">Seoul, Korea</span>
+    </div>
+    <div class="entry-note">Completed military service in the Republic of Korea Army (Sep. 2016 – Jun. 2018)</div>
+  </div>
+
+  <h2>Professional Experience</h2>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">KAIST</span>
+      <span class="entry-date">Aug. 2023 – Present</span>
+    </div>
+    <div class="row">
+      <span class="entry-sub">Graduate Research Assistant, School of Electrical Engineering · Advisor: Prof. Min Seok Jang (<a href="https://janglab.org/team.html">JLAB</a>)</span>
+      <span class="entry-loc">Daejeon, Korea</span>
+    </div>
+  </div>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">Caltech</span>
+      <span class="entry-date">Aug. 2024 – Feb. 2025</span>
+    </div>
+    <div class="row">
+      <span class="entry-sub">Visiting Student Researcher, Applied Physics and Materials Science · Advisor: Prof. Harry A. Atwater (<a href="https://daedalus.caltech.edu/">Atwater Group</a>)</span>
+      <span class="entry-loc">Pasadena, CA, USA</span>
+    </div>
+  </div>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">GIST</span>
+      <span class="entry-date">Mar. 2021 – Aug. 2023</span>
+    </div>
+    <div class="row">
+      <span class="entry-sub">Graduate RA (Sep. 2021 – Aug. 2023) &amp; Undergraduate RA (Mar. 2021 – Aug. 2021), School of EECS · Advisor: Prof. Young Min Song (<a href="https://www.ymsong.net/">FOEL</a>)</span>
+      <span class="entry-loc">Gwangju, Korea</span>
+    </div>
+  </div>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">POSTECH</span>
+      <span class="entry-date">Jan. 2021 – Feb. 2021</span>
+    </div>
+    <div class="row">
+      <span class="entry-sub">Undergraduate Research Assistant, Electrical Engineering · Advisor: Prof. Yoonyoung Chung (<a href="https://chunglab.postech.ac.kr/ISWDLab/index.do">ISWD</a>)</span>
+      <span class="entry-loc">Pohang, Korea</span>
+    </div>
+  </div>
+
+  <h2>Publications</h2>
+  <div class="legend"><sup>†</sup> Equal contribution &nbsp;·&nbsp; <sup>*</sup> Corresponding author &nbsp;(8 journal articles; 3 first-author; 3 Front Covers)</div>
+  <table class="pub-table">
+    <tr>
+      <td class="pub-num">8.</td>
+      <td><strong>Kang, J.</strong><sup>†</sup>; Hong, N.<sup>†</sup>; Yi, C. M.; Go, Y. S.; Thomaschewski, M.; Woo, H. J.; Thureja, P.; Jahng, J.; Atwater, H. A.<sup>*</sup>; Jang, M. S.<sup>*</sup> “<a href="https://doi.org/10.1021/acsphotonics.6c01514">Broadband optical characterization of tetragonal barium titanate by Mueller-matrix spectroscopic ellipsometry</a>.” <em>ACS Photonics</em>, in press (2026). <span class="badge-cover">[Front Cover]</span></td>
+    </tr>
+    <tr>
+      <td class="pub-num">7.</td>
+      <td>Ha, H.<sup>†</sup>; Kong, J.<sup>†</sup>; Kim, J.; <strong>Kang, J.</strong>; Jang, M. S.<sup>*</sup> “<a href="https://doi.org/10.1002/advs.77550">Electrically tunable graphene-metal hybrid metasurfaces for high-efficiency, broadband mid-infrared transmission modulation</a>.” <em>Adv. Sci.</em>, e77550 (2026).</td>
+    </tr>
+    <tr>
+      <td class="pub-num">6.</td>
+      <td>Kim, M. S.<sup>†</sup>; Kim, M. S.<sup>*</sup>; Lee, M.<sup>†</sup>; Jang, H. J.; Kim, D. H.; Chang, S.; Kim, M.; Cho, H.; <strong>Kang, J.</strong>; Choi, C.; Hong, J. P.; Hwang, D. K.; Lee, G. J.<sup>*</sup>; Kim, D.-H.<sup>*</sup>; Song, Y. M.<sup>*</sup> “<a href="https://doi.org/10.1126/sciadv.adp2809">Feline eye-inspired artificial vision for enhanced camouflage breaking under diverse light conditions</a>.” <em>Sci. Adv.</em> <strong>10</strong>, eadp2809 (2024). <span class="badge-cover">[Front Cover]</span></td>
+    </tr>
+    <tr>
+      <td class="pub-num">5.</td>
+      <td>Park, C.<sup>†</sup>; Lee, S.<sup>†</sup>; Lee, T.; <strong>Kang, J.</strong>; Jeon, J.; Park, C.; Kim, S.; Chung, H.<sup>*</sup>; Jang, M. S.<sup>*</sup> “<a href="https://doi.org/10.1088/2040-8986/ad5dcc">Towards subwavelength pixels: nanophotonic color routers for ultra-compact high-efficiency CMOS image sensors</a>.” <em>J. Opt.</em> <strong>26</strong>, 093002 (2024).</td>
+    </tr>
+    <tr>
+      <td class="pub-num">4.</td>
+      <td>Ko, J. H.<sup>†</sup>; Park, J.-H.<sup>*</sup>; Yoo, Y. J.<sup>†</sup>; Chang, S.; <strong>Kang, J.</strong>; Wu, A.; Yang, F.; Kim, S.; Jeon, H.-G.<sup>*</sup>; Song, Y. M.<sup>*</sup> “<a href="https://doi.org/10.1002/advs.202304310">Full-control and switching of optical Fano resonance by continuum state engineering</a>.” <em>Adv. Sci.</em> <strong>10</strong>, 2304310 (2023).</td>
+    </tr>
+    <tr>
+      <td class="pub-num">3.</td>
+      <td><strong>Kang, J.</strong><sup>†</sup>; Yoo, Y. J.<sup>†</sup>; Park, J.-H.<sup>†</sup>; Ko, J. H.; Mahmud, A. A.; Jeon, H.-G.<sup>*</sup>; Song, Y. M.<sup>*</sup> “<a href="https://doi.org/10.1016/j.nantod.2023.101968">DeepGT: deep learning-based quantification of nanosized bioparticles in bright-field micrographs of Gires–Tournois biosensor</a>.” <em>Nano Today</em> <strong>52</strong>, 101968 (2023).</td>
+    </tr>
+    <tr>
+      <td class="pub-num">2.</td>
+      <td><strong>Kang, J.</strong><sup>†</sup>; Yoo, Y. J.<sup>†</sup>; Ko, J. H.; Mahmud, A. A.; Song, Y. M.<sup>*</sup> “<a href="https://doi.org/10.3390/nano13020319">Trilayered Gires–Tournois resonator with ultrasensitive slow-light condition for colorimetric detection of bioparticles</a>.” <em>Nanomaterials</em> <strong>13</strong>, 319 (2023).</td>
+    </tr>
+    <tr>
+      <td class="pub-num">1.</td>
+      <td>Yoo, Y. J.<sup>†</sup>; Ko, J. H.<sup>†</sup>; Lee, G. J.; <strong>Kang, J.</strong>; Kim, M. S.; Stanciu, S. G.; Jeong, H.-H.; Kim, D.-H.<sup>*</sup>; Song, Y. M.<sup>*</sup> “<a href="https://doi.org/10.1002/adma.202110003">Gires–Tournois immunoassay platform for label-free bright-field imaging and facile quantification of bioparticles</a>.” <em>Adv. Mater.</em> <strong>34</strong>, 2110003 (2022). <span class="badge-cover">[Front Cover]</span></td>
+    </tr>
+  </table>
+
+  <h2>Proceedings and Presentations</h2>
+  <div class="legend"><sup>*</sup> Corresponding author &nbsp;(9 presentations)</div>
+  <table class="pub-table">
+    <tr>
+      <td class="pub-num">9.</td>
+      <td><strong>Kang, J.</strong>; Jang, M. S.<sup>*</sup> “Electrically tunable mid-infrared active metasurfaces (Title TBA).” <em>Taiwan–Japan–Korea Joint Symposium for Ph.D. Students (TPS 2027)</em>, Hsinchu, Taiwan (2027). <span class="badge-cover">[Invited Talk, upcoming]</span></td>
+    </tr>
+    <tr>
+      <td class="pub-num">8.</td>
+      <td><strong>Kang, J.</strong>; Hong, N.; Yi, C. M.; Go, Y. S.; Thomaschewski, M.; Woo, H. J.; Thureja, P.; Jahng, J.; Atwater, H. A.; Jang, M. S.<sup>*</sup> “Complex refractive index of tetragonal barium titanate from ultraviolet to far-infrared.” <em>Advanced Lasers and Their Applications (ALTA 2026)</em>, Jeju, Korea (2026).</td>
+    </tr>
+    <tr>
+      <td class="pub-num">7.</td>
+      <td><strong>Kang, J.</strong>; Hong, N.; Thomaschewski, M.; Thureja, P.; Han, S.; Atwater, H. A.<sup>*</sup>; Jang, M. S.<sup>*</sup> “Optical characterization of barium titanate from the visible to mid-infrared range by using Mueller-matrix spectroscopic ellipsometry.” <em>15th International Conference on Metamaterials, Photonic Crystals and Plasmonics (META 2025)</em>, Torremolinos, Spain (2025).</td>
+    </tr>
+    <tr>
+      <td class="pub-num">6.</td>
+      <td><strong>Kang, J.</strong>; Hong, N.; Thomaschewski, M.; Thureja, P.; Han, S.; Atwater, H. A.<sup>*</sup>; Jang, M. S.<sup>*</sup> “Ordinary and extraordinary complex refractive indices of barium titanate by using Mueller-matrix spectroscopic ellipsometry.” <em>2025 A3 Metamaterials Forum</em>, Daejeon, Korea (2025).</td>
+    </tr>
+    <tr>
+      <td class="pub-num">5.</td>
+      <td><strong>Kang, J.</strong>; Han, S.; Kim, J.; Lee, S. E.; Jang, M. S.<sup>*</sup> “Free-space mid-infrared complex modulation by dual-channel graphene nanoribbon metasurface.” <em>2024 MRS Fall Meeting</em>, Boston, USA (2024).</td>
+    </tr>
+    <tr>
+      <td class="pub-num">4.</td>
+      <td><strong>Kang, J.</strong>; Park, J.-H.; Yoo, Y. J.; Ko, J. H.; Jeon, H.-G.<sup>*</sup>; Song, Y. M.<sup>*</sup> “Facile quantification of nanosized bioparticles in bright-field micrograph via deep learning.” <em>2023 MRS Spring Meeting</em>, San Francisco, USA (2023).</td>
+    </tr>
+    <tr>
+      <td class="pub-num">3.</td>
+      <td><strong>Kang, J.</strong>; Park, J.-H.; Yoo, Y. J.; Ko, J. H.; Jeon, H.-G.<sup>*</sup>; Song, Y. M.<sup>*</sup> “Quantitative detection of minuscule bioparticles in bright-field micrograph via learning-based algorithm.” <em>2022 Photonics Conference</em>, Pyeongchang, Korea (2022).</td>
+    </tr>
+    <tr>
+      <td class="pub-num">2.</td>
+      <td><strong>Kang, J.</strong>; Yoo, Y. J.; Ko, J. H.; Song, Y. M.<sup>*</sup> “Label-free colorimetric SARS-CoV-2 immunosensor based on thin-film.” <em>2021 Photonics Conference</em>, Pyeongchang, Korea (2021).</td>
+    </tr>
+    <tr>
+      <td class="pub-num">1.</td>
+      <td>Song, Y.; Kim, Y.; Yun, I.; Jeung, J.; <strong>Kang, J.</strong>; Chung, Y.<sup>*</sup> “<a href="https://doi.org/10.1109/EMBC46164.2021.9629724">Study on optimal position and covering pressure of wearable neck microphone for continuous voice monitoring</a>.” <em>43rd IEEE EMBC 2021</em>, Virtual, Mexico (2021).</td>
+    </tr>
+  </table>
+
+  <h2>Patents</h2>
+  <table class="pub-table">
+    <tr>
+      <td class="pub-num">1.</td>
+      <td>Song, Y. M.; Jeon, H.-G.; <strong>Kang, J.</strong>; Yoo, Y. J.; Park, J.-H. “Optical microscopy image enhancement method using AI model and particle quantification method using the same.” Korean Patent No. 10-2820910 (2025).</td>
+    </tr>
+  </table>
+
+  <h2>Honors and Awards</h2>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">Ph.D. Fellowship, National Research Foundation of Korea (NRF)</span>
+      <span class="entry-date">Sep. 2024 – Aug. 2026</span>
+    </div>
+    <div class="entry-note">Research fellowship on electrically tunable mid-infrared active metasurfaces</div>
+  </div>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">Excellent Student Thesis Award, Advanced Lasers and Their Applications (ALTA 2026)</span>
+      <span class="entry-date">May 2026</span>
+    </div>
+  </div>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">Excellent Thesis Award, 2022 Photonics Conference</span>
+      <span class="entry-date">Dec. 2022</span>
+    </div>
+  </div>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">Excellent Poster Award, School of EECS, GIST</span>
+      <span class="entry-date">Dec. 2022</span>
+    </div>
+  </div>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">Excellent Poster Award, School of EECS, GIST</span>
+      <span class="entry-date">Dec. 2021</span>
+    </div>
+  </div>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">Summa Cum Laude (Salutatorian), Soongsil University</span>
+      <span class="entry-date">2021</span>
+    </div>
+  </div>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">Baek-Ma Academic Excellence Scholarship, Soongsil University</span>
+      <span class="entry-date">2019</span>
+    </div>
+  </div>
+
+  <h2>Research Activities</h2>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">BaTiO₃-based electro-optic active metasurfaces</span>
+      <span class="entry-date">Aug. 2024 – Present</span>
+    </div>
+    <div class="entry-note">Leading broadband optical characterization (with Caltech Atwater Group), electro-optic design, and nanofabrication of active metasurfaces.</div>
+  </div>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">Graphene plasmonic active metasurfaces for mid-infrared modulation</span>
+      <span class="entry-date">Sep. 2023 – Present</span>
+    </div>
+    <div class="entry-note">Leading end-to-end inverse design, nanofabrication, and optical characterization of electrically tunable graphene plasmonic metasurfaces.</div>
+  </div>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">DeepGT: deep learning-based quantification of nanosized bioparticles in Gires–Tournois biosensor</span>
+      <span class="entry-date">Sep. 2021 – Aug. 2023</span>
+    </div>
+    <div class="entry-note">Led design, fabrication, and deep-learning analysis of GT biosensors. Supported by NRF of Korea, ITC-IPAC, and US Army Research Office.</div>
+  </div>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">Feline eye-inspired artificial vision camera</span>
+      <span class="entry-date">Mar. 2021 – Jun. 2021</span>
+    </div>
+    <div class="entry-note">Contributing researcher (co-author, <em>Sci. Adv.</em> 2024 Front Cover).</div>
+  </div>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">Wearable neck microphone for continuous voice monitoring</span>
+      <span class="entry-date">Jan. 2021 – Feb. 2021</span>
+    </div>
+    <div class="entry-note">Contributing researcher (co-author, <em>IEEE EMBC</em> 2021).</div>
+  </div>
+
+  <h2>Technical Expertise</h2>
+  <table class="skill-table">
+    <tr>
+      <td class="skill-label">Programming</td>
+      <td>MATLAB, Python, Mathematica</td>
+    </tr>
+    <tr>
+      <td class="skill-label">EM Simulation</td>
+      <td><strong>FDTD (Finite-Difference Time-Domain):</strong> Ansys Lumerical, Synopsys RSoft, MEEP<br /><strong>RCWA (Rigorous Coupled-Wave Analysis):</strong> Ansys Lumerical, Synopsys RSoft, Reticolo, MEENT<br /><strong>FEM (Finite Element Method):</strong> COMSOL Multiphysics</td>
+    </tr>
+    <tr>
+      <td class="skill-label">Nanofabrication</td>
+      <td><strong>Lithography:</strong> Electron-beam lithography, maskless lithography, photolithography<br /><strong>Deposition &amp; Thermal:</strong> PECVD, thermal evaporation, e-beam evaporation, RF magnetron sputtering, wet thermal oxidation, rapid thermal annealing (RTA)<br /><strong>Etching &amp; Back-end:</strong> Wet etching, reactive ion etching (RIE), inductively coupled plasma RIE (ICP-RIE), wafer lapping and polishing, wafer dicing, wire bonding</td>
+    </tr>
+    <tr>
+      <td class="skill-label">Characterization</td>
+      <td><strong>Microscopy:</strong> Scanning electron microscopy (SEM), transmission electron microscopy (TEM), atomic force microscopy (AFM), scattering-type scanning near-field optical microscopy (s-SNOM), surface profilometry<br /><strong>Optical Spectroscopy:</strong> Mueller-matrix spectroscopic ellipsometry, UV–Vis–NIR spectrophotometry, Fourier-transform infrared (FTIR) spectroscopy<br /><strong>Materials &amp; Sensing:</strong> X-ray diffraction (XRD), electron backscatter diffraction (EBSD), Raman microscopy, water contact angle measurement, humidity sensing, chemical gas sensing</td>
+    </tr>
+  </table>
+
+  <h2>Teaching Experience</h2>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">EE204 Electromagnetics I — Teaching Assistant, KAIST</span>
+      <span class="entry-date">2023 – 2026</span>
+    </div>
+    <div class="entry-note">School of Electrical Engineering · Fall 2023, Spring 2025, Fall 2025, Spring 2026, Fall 2026 (5 semesters)</div>
+  </div>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">EE485 My EE I — Teaching Assistant, KAIST</span>
+      <span class="entry-date">Spring 2024</span>
+    </div>
+  </div>
+
+  <h2>Academic Service</h2>
+  <div class="entry">
+    <div class="row">
+      <span class="entry-title">Peer Reviewer — <em>Nanotechnology</em> (IOP Publishing)</span>
+      <span class="entry-date">2026</span>
+    </div>
+  </div>
+
+  <h2>Cover Pictures</h2>
+  <div class="cover-grid">
+    <div class="cover-item">
+      <img src="../assets/img/papers/acs_photonics_2026.jpg" alt="ACS Photonics 2026 Front Cover" />
+      <div class="cover-cap"><strong>ACS Photonics</strong> (2026, draft)<br />Broadband BaTiO₃ ellipsometry</div>
+    </div>
+    <div class="cover-item">
+      <img src="../assets/img/papers/sci_adv_2024.jpg" alt="Science Advances 2024 Front Cover" />
+      <div class="cover-cap"><strong>Science Advances</strong> 10, eadp2809 (2024)<br />Feline eye-inspired vision</div>
+    </div>
+    <div class="cover-item">
+      <img src="../assets/img/papers/adv_mater_2022.jpg" alt="Advanced Materials 2022 Front Cover" />
+      <div class="cover-cap"><strong>Advanced Materials</strong> 34, 2110003 (2022)<br />Gires–Tournois biosensor</div>
+    </div>
+  </div>
+
+  <h2>References</h2>
+  <div class="ref-grid">
+    <div class="ref-box">
+      <div class="ref-name">Prof. Min Seok Jang</div>
+      <div class="ref-affil">School of Electrical Engineering, KAIST</div>
+    </div>
+    <div class="ref-box">
+      <div class="ref-name">Prof. Young Min Song</div>
+      <div class="ref-affil">School of Electrical Engineering, KAIST</div>
+    </div>
+    <div class="ref-box">
+      <div class="ref-name">Prof. Harry A. Atwater</div>
+      <div class="ref-affil">Dept. of Applied Physics &amp; Materials Science, Caltech</div>
+    </div>
+    <div class="ref-box">
+      <div class="ref-name">Prof. Yoonyoung Chung</div>
+      <div class="ref-affil">Dept. of Electrical Engineering, POSTECH</div>
+    </div>
+  </div>
+</body>
+</html>
+
