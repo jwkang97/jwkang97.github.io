@@ -5,9 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Achievements — Jiwon Kang</title>
   <meta name="description" content="Publications, conference presentations, patents, research activities, and honors of Jiwon Kang (KAIST EE)." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
@@ -15,13 +13,12 @@
 
   <header class="site-header">
     <nav class="nav-inner" aria-label="Main navigation">
-      <a class="brand" href="index.html">
-        <span class="brand-dot" aria-hidden="true"></span>
-        Jiwon Kang
-      </a>
+      <a class="brand" href="index.html">J<span class="sc">IWON</span><span class="brand-gap" aria-hidden="true"></span>K<span class="sc">ANG</span></a>
       <div class="nav-links">
         <a href="index.html">Main</a>
+        <a href="research.html">Research</a>
         <a href="achievements.html" class="active">Achievements</a>
+        <a href="honors.html">Honors</a>
         <a href="cv.html">CV</a>
         <a href="contact.html">Contact</a>
         <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle theme"></button>
@@ -31,8 +28,8 @@
 
   <main class="container">
     <section class="page-hero">
-      <h1 class="page-title">Research Achievements</h1>
-      <p class="page-lead">Peer-reviewed publications, ongoing research activities, conference talks, patent, and honors. (<sup>†</sup> Equal contribution · <sup>*</sup> Corresponding author)</p>
+      <h1 class="page-title">Achievements</h1>
+      <p class="page-lead">Peer-reviewed journal articles, conference proceedings &amp; presentations, and patent. (<sup>†</sup> Equal contribution · <sup>*</sup> Corresponding author)</p>
     </section>
 
     <!-- Impact metrics -->
@@ -43,30 +40,29 @@
       </div>
       <div class="stat-box">
         <div class="stat-num">3</div>
+        <div class="stat-label">First-Author Papers</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">3</div>
         <div class="stat-label">Front Covers</div>
       </div>
       <div class="stat-box">
-        <div class="stat-num">9</div>
+        <div class="stat-num">9 <span class="stat-sub">(8 1st)</span></div>
         <div class="stat-label">Presentations</div>
       </div>
       <div class="stat-box">
         <div class="stat-num">1</div>
         <div class="stat-label">Patent</div>
       </div>
-      <div class="stat-box">
-        <div class="stat-num">7</div>
-        <div class="stat-label">Honors &amp; Awards</div>
-      </div>
     </div>
 
     <!-- Category filters -->
     <div class="filter-bar" role="tablist" aria-label="Filter achievements">
       <button class="filter-btn active" type="button" data-filter="all">All</button>
-      <button class="filter-btn" type="button" data-filter="journals">Journal Articles (8)</button>
-      <button class="filter-btn" type="button" data-filter="projects">Research Activities (5)</button>
+      <button class="filter-btn" type="button" data-filter="first-author">First-Author Journals (3)</button>
+      <button class="filter-btn" type="button" data-filter="journals">All Journals (8)</button>
       <button class="filter-btn" type="button" data-filter="conferences">Presentations (9)</button>
       <button class="filter-btn" type="button" data-filter="patents">Patents (1)</button>
-      <button class="filter-btn" type="button" data-filter="awards">Awards (7)</button>
     </div>
 
     <!-- Journal Articles -->
@@ -78,7 +74,7 @@
 
       <div class="pub-list">
         <!-- 8. ACS Photonics 2026 -->
-        <article class="pub-card">
+        <article class="pub-card" data-first-author="true">
           <div class="pub-thumb-wrap cover-portrait" data-lightbox data-caption="Front Cover of ACS Photonics (2026, draft) — Broadband optical characterization of tetragonal barium titanate">
             <img class="pub-thumb" src="assets/img/papers/acs_photonics_2026.jpg" alt="ACS Photonics 2026 Front Cover" />
           </div>
@@ -86,6 +82,7 @@
             <div class="pub-meta-top">
               <span class="venue-badge">ACS Photonics</span>
               <span class="year-tag">2026 · in press</span>
+              <span class="first-badge">First Author</span>
               <span class="award-badge">Front Cover</span>
             </div>
             <h3 class="pub-title">
@@ -249,7 +246,7 @@
         </article>
 
         <!-- 3. Nano Today 2023 -->
-        <article class="pub-card">
+        <article class="pub-card" data-first-author="true">
           <div class="pub-thumb-wrap" data-lightbox data-caption="DeepGT: Deep learning-based quantification of nanosized bioparticles (Nano Today, 2023)">
             <img class="pub-thumb" src="assets/img/papers/nano_today_2023.svg" alt="Nano Today 2023 DeepGT" />
           </div>
@@ -257,6 +254,7 @@
             <div class="pub-meta-top">
               <span class="venue-badge">Nano Today</span>
               <span class="year-tag">2023 · Vol. 52, 101968</span>
+              <span class="first-badge">First Author</span>
             </div>
             <h3 class="pub-title">
               <a href="https://doi.org/10.1016/j.nantod.2023.101968" target="_blank" rel="noopener">DeepGT: deep learning-based quantification of nanosized bioparticles in bright-field micrographs of Gires–Tournois biosensor</a>
@@ -283,7 +281,7 @@
         </article>
 
         <!-- 2. Nanomaterials 2023 -->
-        <article class="pub-card">
+        <article class="pub-card" data-first-author="true">
           <div class="pub-thumb-wrap" data-lightbox data-caption="Trilayered Gires–Tournois resonator with ultrasensitive slow-light condition (Nanomaterials, 2023)">
             <img class="pub-thumb" src="assets/img/papers/nanomaterials_2023.svg" alt="Nanomaterials 2023" />
           </div>
@@ -291,6 +289,7 @@
             <div class="pub-meta-top">
               <span class="venue-badge">Nanomaterials</span>
               <span class="year-tag">2023 · Vol. 13, 319</span>
+              <span class="first-badge">First Author</span>
             </div>
             <h3 class="pub-title">
               <a href="https://doi.org/10.3390/nano13020319" target="_blank" rel="noopener">Trilayered Gires–Tournois resonator with ultrasensitive slow-light condition for colorimetric detection of bioparticles</a>
@@ -353,51 +352,6 @@
             </div>
           </div>
         </article>
-      </div>
-    </section>
-
-    <!-- Research Activities -->
-    <section class="card" data-category="projects">
-      <div class="section-header">
-        <h2 class="section-title">Research Activities</h2>
-        <p class="section-subtitle">Key projects led and contributed to across KAIST, Caltech, GIST, and POSTECH</p>
-      </div>
-      <div class="entry-list">
-        <div class="entry-row">
-          <div class="entry-head">
-            <h3 class="entry-title">BaTiO₃-based active metasurface for mid-infrared complex-amplitude modulation</h3>
-            <span class="entry-date">Aug. 2024 – Present</span>
-          </div>
-          <p class="entry-sub">Leading the overall project: broadband anisotropic characterization (with Caltech), electro-optic design, and nanofabrication of active metasurfaces.</p>
-        </div>
-        <div class="entry-row">
-          <div class="entry-head">
-            <h3 class="entry-title">Ion-gel-gated dual-channel graphene nanoribbon metasurfaces for mid-infrared complex-amplitude modulation</h3>
-            <span class="entry-date">Sep. 2023 – Present</span>
-          </div>
-          <p class="entry-sub">Leading the overall project (NRF Ph.D. Fellowship): inverse electromagnetic design, nanofabrication, and coherent mid-IR modulation demonstration.</p>
-        </div>
-        <div class="entry-row">
-          <div class="entry-head">
-            <h3 class="entry-title">DeepGT: deep learning-based quantification of nanosized bioparticles in bright-field micrographs of Gires–Tournois biosensor</h3>
-            <span class="entry-date">Sep. 2021 – Aug. 2023</span>
-          </div>
-          <p class="entry-sub">Led the overall project (design, fabrication, and deep-learning analysis of GT biosensors). Supported by NRF of Korea, ITC-IPAC, and US Army Research Office.</p>
-        </div>
-        <div class="entry-row">
-          <div class="entry-head">
-            <h3 class="entry-title">Feline eye-inspired artificial vision camera</h3>
-            <span class="entry-date">Mar. 2021 – Jun. 2021</span>
-          </div>
-          <p class="entry-sub">Contributing researcher (co-author, <em>Science Advances</em> 2024 Front Cover).</p>
-        </div>
-        <div class="entry-row">
-          <div class="entry-head">
-            <h3 class="entry-title">Wearable neck microphone for continuous voice monitoring</h3>
-            <span class="entry-date">Jan. 2021 – Feb. 2021</span>
-          </div>
-          <p class="entry-sub">Contributing researcher at POSTECH (co-author, <em>IEEE EMBC</em> 2021).</p>
-        </div>
       </div>
     </section>
 
@@ -486,62 +440,6 @@
             <span class="entry-date">2025</span>
           </div>
           <p class="entry-sub">Y. M. Song, H.-G. Jeon, <strong>J. Kang</strong>, Y. J. Yoo, J.-H. Park · Korean Patent No. <strong>10-2820910</strong>.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Honors & Awards -->
-    <section class="card" data-category="awards">
-      <div class="section-header">
-        <h2 class="section-title">Awards &amp; Fellowships</h2>
-      </div>
-      <div class="entry-list">
-        <div class="entry-row">
-          <div class="entry-head">
-            <h3 class="entry-title">Ph.D. Fellowship, National Research Foundation of Korea (NRF)</h3>
-            <span class="entry-date">Sep. 2024 – Aug. 2026</span>
-          </div>
-          <p class="entry-sub">Project: “Active metasurface using ion-gel based multi-finger graphene nanoribbons dual-channel for mid-infrared complex modulation”</p>
-        </div>
-        <div class="entry-row">
-          <div class="entry-head">
-            <h3 class="entry-title">Excellent Student Thesis Award, ALTA 2026</h3>
-            <span class="entry-date">May 2026</span>
-          </div>
-          <p class="entry-sub">“Complex refractive index of tetragonal barium titanate from ultraviolet to far-infrared”</p>
-        </div>
-        <div class="entry-row">
-          <div class="entry-head">
-            <h3 class="entry-title">Excellent Thesis Award, 2022 Photonics Conference</h3>
-            <span class="entry-date">Dec. 2022</span>
-          </div>
-          <p class="entry-sub">“Quantitative detection of minuscule bioparticles in bright-field micrograph via learning-based algorithm”</p>
-        </div>
-        <div class="entry-row">
-          <div class="entry-head">
-            <h3 class="entry-title">Excellent Poster Award, School of EECS, GIST</h3>
-            <span class="entry-date">Dec. 2022</span>
-          </div>
-          <p class="entry-sub">“Quantitative detection of minuscule bioparticles in bright-field micrograph via learning-based algorithm”</p>
-        </div>
-        <div class="entry-row">
-          <div class="entry-head">
-            <h3 class="entry-title">Excellent Poster Award, School of EECS, GIST</h3>
-            <span class="entry-date">Dec. 2021</span>
-          </div>
-          <p class="entry-sub">“Label-free colorimetric SARS-CoV-2 immunosensor based on thin-film”</p>
-        </div>
-        <div class="entry-row">
-          <div class="entry-head">
-            <h3 class="entry-title">Summa Cum Laude (Salutatorian), Soongsil University</h3>
-            <span class="entry-date">2021</span>
-          </div>
-        </div>
-        <div class="entry-row">
-          <div class="entry-head">
-            <h3 class="entry-title">Baek-Ma Academic Excellence Scholarship, Soongsil University</h3>
-            <span class="entry-date">2019</span>
-          </div>
         </div>
       </div>
     </section>

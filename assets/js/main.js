@@ -41,9 +41,10 @@
       });
     }
 
-    // 3. Achievements filter tabs
+    // 3. Achievements filter tabs (including First-Author sub-filter)
     const filterBtns = document.querySelectorAll(".filter-btn");
     const sections = document.querySelectorAll("[data-category]");
+    const journalCards = document.querySelectorAll('[data-category="journals"] .pub-card');
     if (filterBtns.length && sections.length) {
       filterBtns.forEach((btn) => {
         btn.addEventListener("click", () => {
@@ -51,8 +52,15 @@
           filterBtns.forEach((b) => b.classList.remove("active"));
           btn.classList.add("active");
           sections.forEach((sec) => {
-            const show = target === "all" || sec.dataset.category === target;
+            const show =
+              target === "all" ||
+              sec.dataset.category === target ||
+              (target === "first-author" && sec.dataset.category === "journals");
             sec.classList.toggle("hidden-section", !show);
+          });
+          journalCards.forEach((card) => {
+            const showCard = target !== "first-author" || card.dataset.firstAuthor === "true";
+            card.classList.toggle("hidden-section", !showCard);
           });
         });
       });
