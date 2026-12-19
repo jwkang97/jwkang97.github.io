@@ -5,7 +5,7 @@ Live site: **https://jwkang97.github.io**
 Minimal, fast, zero-build static academic website (HTML5 / CSS3 / Vanilla JS) featuring:
 - `index.html` — Main profile, research identity, recent news, and selected highlights
 - `achievements.html` — Filterable journal articles (with official DOI links, BibTeX copy, and clickable figures), research activities, conference presentations, patent, and awards
-- `cv.html` — Structured web CV with PDF download (`assets/pdf/CV_Jiwon_Kang.pdf`)
+- `cv.html` — Structured web CV with PDF download (`assets/pdf/CV_Jiwon_Kang_2701.pdf`)
 - `contact.html` — Direct contact info, one-click email copy, and academic profile links
 
 ## Replacing Paper Figures
