@@ -6,7 +6,7 @@
   <title>CV — Jiwon Kang</title>
   <meta name="description" content="Curriculum Vitae of Jiwon Kang, Ph.D. Candidate in Electrical Engineering at KAIST." />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="assets/css/style.css?v=20261220-7" />
+  <link rel="stylesheet" href="assets/css/style.css?v=20261220-8" />
 </head>
 <body>
   <div class="top-accent-bar"></div>
@@ -123,45 +123,88 @@
       <div class="section-header">
         <h2 class="section-title">Technical Expertise</h2>
       </div>
-      <div class="skill-group">
-        <h3 class="skill-group-title">Computation &amp; Electromagnetic Simulation</h3>
-        <div class="chip-wrap">
-          <span class="skill-chip">MATLAB (Advanced)</span>
-          <span class="skill-chip">Python (Advanced)</span>
-          <span class="skill-chip">Mathematica</span>
-          <span class="skill-chip">FDTD / FEM / RCWA</span>
-          <span class="skill-chip">Ansys Lumerical</span>
-          <span class="skill-chip">Synopsys RSoft</span>
-          <span class="skill-chip">COMSOL Multiphysics</span>
-          <span class="skill-chip">MEEP</span>
-          <span class="skill-chip">Reticolo</span>
-          <span class="skill-chip">MEENT</span>
+      <div class="skill-stack">
+        <!-- 1. Programming -->
+        <div class="skill-block">
+          <h3 class="skill-major-title">Programming</h3>
+          <div class="chip-wrap">
+            <span class="skill-chip">MATLAB</span>
+            <span class="skill-chip">Python</span>
+            <span class="skill-chip">Mathematica</span>
+          </div>
         </div>
-      </div>
-      <div class="skill-group">
-        <h3 class="skill-group-title">Nanofabrication</h3>
-        <div class="chip-wrap">
-          <span class="skill-chip">Electron-Beam Lithography</span>
-          <span class="skill-chip">Maskless &amp; Photolithography</span>
-          <span class="skill-chip">PECVD</span>
-          <span class="skill-chip">Thermal &amp; E-beam Evaporation</span>
-          <span class="skill-chip">RF Sputtering (in-situ Ellipsometry)</span>
-          <span class="skill-chip">Wet Thermal Oxidation &amp; RTA</span>
-          <span class="skill-chip">Wet / RIE / ICP-RIE Etching</span>
-          <span class="skill-chip">Lapping, Polishing, Dicing &amp; Wire Bonding</span>
+
+        <!-- 2. Electromagnetic Simulation -->
+        <div class="skill-block">
+          <h3 class="skill-major-title">Electromagnetic Simulation</h3>
+          <div class="skill-sub-list">
+            <div>
+              <div class="skill-sub-label">FDTD (Finite-Difference Time-Domain)</div>
+              <div class="chip-wrap">
+                <span class="skill-chip">Ansys Lumerical</span>
+                <span class="skill-chip">Synopsys RSoft</span>
+                <span class="skill-chip">MEEP</span>
+              </div>
+            </div>
+            <div>
+              <div class="skill-sub-label">RCWA (Rigorous Coupled-Wave Analysis)</div>
+              <div class="chip-wrap">
+                <span class="skill-chip">Ansys Lumerical</span>
+                <span class="skill-chip">Synopsys RSoft</span>
+                <span class="skill-chip">Reticolo</span>
+                <span class="skill-chip">MEENT</span>
+              </div>
+            </div>
+            <div>
+              <div class="skill-sub-label">FEM (Finite Element Method)</div>
+              <div class="chip-wrap">
+                <span class="skill-chip">COMSOL Multiphysics</span>
+              </div>
+            </div>
+          </div>
         </div>
-      </div>
-      <div class="skill-group">
-        <h3 class="skill-group-title">Characterization &amp; Metrology</h3>
-        <div class="chip-wrap">
-          <span class="skill-chip">SEM / TEM / AFM</span>
-          <span class="skill-chip">s-SNOM</span>
-          <span class="skill-chip">Surface Profilometry</span>
-          <span class="skill-chip">Mueller-Matrix Ellipsometry</span>
-          <span class="skill-chip">UV–Vis–NIR Spectrophotometry</span>
-          <span class="skill-chip">FTIR Spectroscopy</span>
-          <span class="skill-chip">XRD / EBSD / Raman</span>
-          <span class="skill-chip">Contact Angle &amp; Chemical/Humidity Sensing</span>
+
+        <!-- 3. Nanofabrication -->
+        <div class="skill-block">
+          <h3 class="skill-major-title">Nanofabrication</h3>
+          <div class="chip-wrap">
+            <span class="skill-chip">Electron-Beam Lithography</span>
+            <span class="skill-chip">Maskless Lithography</span>
+            <span class="skill-chip">Photolithography</span>
+            <span class="skill-chip">PECVD</span>
+            <span class="skill-chip">Thermal Evaporation</span>
+            <span class="skill-chip">E-Beam Evaporation</span>
+            <span class="skill-chip">RF Magnetron Sputtering</span>
+            <span class="skill-chip">Wet Thermal Oxidation</span>
+            <span class="skill-chip">Rapid Thermal Annealing (RTA)</span>
+            <span class="skill-chip">Wet Etching</span>
+            <span class="skill-chip">Reactive Ion Etching (RIE)</span>
+            <span class="skill-chip">Inductively Coupled Plasma RIE (ICP-RIE)</span>
+            <span class="skill-chip">Wafer Lapping &amp; Polishing</span>
+            <span class="skill-chip">Wafer Dicing</span>
+            <span class="skill-chip">Wire Bonding</span>
+          </div>
+        </div>
+
+        <!-- 4. Characterization & Metrology -->
+        <div class="skill-block">
+          <h3 class="skill-major-title">Characterization &amp; Metrology</h3>
+          <div class="chip-wrap">
+            <span class="skill-chip">Scanning Electron Microscopy (SEM)</span>
+            <span class="skill-chip">Transmission Electron Microscopy (TEM)</span>
+            <span class="skill-chip">Atomic Force Microscopy (AFM)</span>
+            <span class="skill-chip">Scattering-Type Scanning Near-Field Optical Microscopy (s-SNOM)</span>
+            <span class="skill-chip">Surface Profilometry</span>
+            <span class="skill-chip">Mueller-Matrix Spectroscopic Ellipsometry</span>
+            <span class="skill-chip">UV–Vis–NIR Spectrophotometry</span>
+            <span class="skill-chip">Fourier-Transform Infrared (FTIR) Spectroscopy</span>
+            <span class="skill-chip">X-Ray Diffraction (XRD)</span>
+            <span class="skill-chip">Electron Backscatter Diffraction (EBSD)</span>
+            <span class="skill-chip">Raman Microscopy</span>
+            <span class="skill-chip">Water Contact Angle Measurement</span>
+            <span class="skill-chip">Humidity Sensing</span>
+            <span class="skill-chip">Chemical Gas Sensing</span>
+          </div>
         </div>
       </div>
     </section>
