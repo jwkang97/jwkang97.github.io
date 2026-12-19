@@ -6,32 +6,6 @@
 :root {
   --font-sans: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  --bg: #f6f8fb;
-  --surface: #ffffff;
-  --surface-subtle: #f1f5f9;
-  --text: #0f172a;
-  --text-secondary: #475569;
-  --text-muted: #64748b;
-  --border: #e2e8f0;
-  --border-strong: #cbd5e1;
-  --accent: #0f4c81;
-  --accent-hover: #0a3660;
-  --accent-soft: #eff6ff;
-  --teal: #0d9488;
-  --gold-bg: #fef3c7;
-  --gold-text: #92400e;
-  --gold-border: #fde68a;
-  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
-  --shadow-md: 0 8px 28px rgba(15, 23, 42, 0.06);
-  --shadow-hover: 0 12px 34px rgba(15, 23, 42, 0.09);
-  --nav-bg: rgba(246, 248, 251, 0.82);
-  --radius-lg: 18px;
-  --radius-md: 12px;
-  --radius-sm: 8px;
-  --max-w: 940px;
-}
-
-[data-theme="dark"] {
   --bg: #0b1120;
   --surface: #111827;
   --surface-subtle: #1e293b;
@@ -50,7 +24,11 @@
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
   --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.32);
   --shadow-hover: 0 14px 36px rgba(0, 0, 0, 0.45);
-  --nav-bg: rgba(11, 17, 32, 0.84);
+  --nav-bg: rgba(11, 17, 32, 0.86);
+  --radius-lg: 18px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --max-w: 940px;
 }
 
 *, *::before, *::after {
@@ -135,13 +113,9 @@ a:hover {
   width: 150px;
   height: 56px;
   margin: -8px 0;
-  background: linear-gradient(120deg, #0f172a 0%, #0f4c81 62%, #0d9488 100%);
+  background: linear-gradient(120deg, #f8fafc 0%, #38bdf8 62%, #2dd4bf 100%);
   -webkit-mask: url("../img/signature_mask.png") no-repeat left center / contain;
   mask: url("../img/signature_mask.png") no-repeat left center / contain;
-}
-
-[data-theme="dark"] .brand-signature {
-  background: linear-gradient(120deg, #f8fafc 0%, #38bdf8 62%, #2dd4bf 100%);
 }
 
 .nav-links {
@@ -1240,9 +1214,6 @@ a:hover {
   height: 320px;
   border: 0;
   display: block;
-}
-
-[data-theme="dark"] .map-frame {
   filter: invert(90%) hue-rotate(180deg) contrast(0.92);
 }
 
@@ -1264,72 +1235,17 @@ a:hover {
   transform: translateX(3px);
 }
 
-/* Honors color accents */
-.honor-card {
-  position: relative;
-  border-top: 3px solid var(--accent);
-}
-
-.honor-card.honor-fellowship {
-  border-top-color: #0f4c81;
-}
-
-.honor-card.honor-fellowship .section-title {
-  color: #0f4c81;
-}
-
-[data-theme="dark"] .honor-card.honor-fellowship {
-  border-top-color: #38bdf8;
-}
-
-[data-theme="dark"] .honor-card.honor-fellowship .section-title {
+/* Honors subtle heading color accents */
+.honor-fellowship .section-title {
   color: #38bdf8;
 }
 
-.honor-card.honor-award {
-  border-top-color: #0d9488;
-}
-
-.honor-card.honor-award .section-title {
-  color: #0d9488;
-}
-
-[data-theme="dark"] .honor-card.honor-award {
-  border-top-color: #2dd4bf;
-}
-
-[data-theme="dark"] .honor-card.honor-award .section-title {
+.honor-award .section-title {
   color: #2dd4bf;
 }
 
-.honor-card.honor-distinction {
-  border-top-color: #b45309;
-}
-
-.honor-card.honor-distinction .section-title {
-  color: #b45309;
-}
-
-[data-theme="dark"] .honor-card.honor-distinction {
-  border-top-color: #fbbf24;
-}
-
-[data-theme="dark"] .honor-card.honor-distinction .section-title {
+.honor-distinction .section-title {
   color: #fbbf24;
-}
-
-.honor-title-wrap {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-}
-
-.honor-dot {
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: currentColor;
-  flex-shrink: 0;
 }
 
 .date-pill {
