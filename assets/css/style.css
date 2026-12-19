@@ -190,11 +190,17 @@ a:hover {
   color: var(--accent);
 }
 
-/* Main container */
+/* Subtle page entrance */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
 .container {
   max-width: var(--max-w);
   margin: 0 auto;
-  padding: 2.1rem 1.25rem 3.5rem;
+  padding: 2.2rem 1.25rem 3.6rem;
+  animation: fadeUp 0.28s ease-out;
 }
 
 /* Card primitives */
@@ -372,6 +378,11 @@ a:hover {
   transition: all 0.16s ease;
 }
 
+.pill-link.compact {
+  flex: 0 0 auto;
+  padding: 0.5rem 1.05rem;
+}
+
 .pill-link:hover {
   border-color: var(--accent);
   color: var(--accent);
@@ -523,10 +534,11 @@ a:hover {
 
 .research-body {
   font-size: 1.03rem;
-  line-height: 1.78;
+  line-height: 1.8;
   color: var(--text-secondary);
   margin: 0;
   padding-left: 1.9rem;
+  max-width: 74ch;
 }
 
 .research-refs {
@@ -1152,6 +1164,28 @@ a:hover {
   height: 320px;
   border: 0;
   display: block;
+}
+
+[data-theme="dark"] .map-frame {
+  filter: invert(90%) hue-rotate(180deg) contrast(0.92);
+}
+
+.section-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.section-link .cta-arrow {
+  display: inline-block;
+  transition: transform 0.16s ease;
+}
+
+.section-link:hover .cta-arrow {
+  transform: translateX(3px);
 }
 
 /* Lightbox Modal */
