@@ -1263,6 +1263,87 @@ a:hover {
   transform: translateX(3px);
 }
 
+/* Honors color accents */
+.honor-card {
+  position: relative;
+  border-top: 3px solid var(--accent);
+}
+
+.honor-card.honor-fellowship {
+  border-top-color: #0f4c81;
+}
+
+.honor-card.honor-fellowship .section-title {
+  color: #0f4c81;
+}
+
+[data-theme="dark"] .honor-card.honor-fellowship {
+  border-top-color: #38bdf8;
+}
+
+[data-theme="dark"] .honor-card.honor-fellowship .section-title {
+  color: #38bdf8;
+}
+
+.honor-card.honor-award {
+  border-top-color: #0d9488;
+}
+
+.honor-card.honor-award .section-title {
+  color: #0d9488;
+}
+
+[data-theme="dark"] .honor-card.honor-award {
+  border-top-color: #2dd4bf;
+}
+
+[data-theme="dark"] .honor-card.honor-award .section-title {
+  color: #2dd4bf;
+}
+
+.honor-card.honor-distinction {
+  border-top-color: #b45309;
+}
+
+.honor-card.honor-distinction .section-title {
+  color: #b45309;
+}
+
+[data-theme="dark"] .honor-card.honor-distinction {
+  border-top-color: #fbbf24;
+}
+
+[data-theme="dark"] .honor-card.honor-distinction .section-title {
+  color: #fbbf24;
+}
+
+.honor-title-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.honor-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: currentColor;
+  flex-shrink: 0;
+}
+
+.date-pill {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.83rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  padding: 0.16rem 0.62rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
 /* Lightbox Modal */
 .lightbox {
   position: fixed;
