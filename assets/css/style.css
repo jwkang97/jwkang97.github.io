@@ -913,6 +913,14 @@ a:hover {
   background: var(--accent-soft);
 }
 
+.action-chip.is-pending {
+  opacity: 0.42;
+  cursor: default;
+  border-style: dashed;
+  pointer-events: none;
+  user-select: none;
+}
+
 .ri-group {
   display: inline-flex;
   align-items: center;
