@@ -1328,6 +1328,108 @@ a:hover {
   color: #fbbf24;
 }
 
+.honor-gallery .section-title {
+  color: #93c5fd;
+}
+
+/* Awards & Certificates Gallery */
+.award-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.05rem;
+}
+
+.award-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.award-card:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+.award-thumb-wrap {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  padding: 0.7rem;
+  background: #0a1020;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: zoom-in;
+  overflow: hidden;
+}
+
+.award-thumb-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 5px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.42);
+  transition: transform 0.22s ease;
+}
+
+.award-thumb-wrap:hover img {
+  transform: scale(1.03);
+}
+
+.award-thumb-wrap::after {
+  content: "";
+  position: absolute;
+  right: 9px;
+  bottom: 9px;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  background: rgba(11, 17, 32, 0.78) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23e2e8f0' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='8'/%3E%3Cpath d='m21 21-4.3-4.3'/%3E%3Cpath d='M11 8v6'/%3E%3Cpath d='M8 11h6'/%3E%3C/svg%3E") center / 14px 14px no-repeat;
+  border: 1px solid rgba(148, 163, 184, 0.32);
+  opacity: 0.82;
+  transition: opacity 0.16s ease, border-color 0.16s ease, transform 0.16s ease;
+}
+
+.award-thumb-wrap:hover::after {
+  opacity: 1;
+  border-color: var(--accent);
+  transform: scale(1.06);
+}
+
+.award-meta {
+  padding: 0.78rem 0.85rem 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.award-date {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.award-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.35;
+  margin: 0;
+}
+
+.award-org {
+  font-size: 0.79rem;
+  color: var(--text-muted);
+  line-height: 1.35;
+  margin: 0;
+}
+
 .date-pill {
   font-family: var(--font-sans);
   font-variant-numeric: tabular-nums;
@@ -1592,6 +1694,22 @@ a:hover {
   }
   .map-frame {
     height: 250px;
+  }
+  .award-gallery {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.72rem;
+  }
+  .award-thumb-wrap {
+    padding: 0.48rem;
+  }
+  .award-meta {
+    padding: 0.62rem 0.66rem 0.7rem;
+  }
+  .award-name {
+    font-size: 0.82rem;
+  }
+  .award-org {
+    font-size: 0.73rem;
   }
   .lightbox {
     padding: 0.75rem;
