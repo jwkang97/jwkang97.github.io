@@ -124,5 +124,64 @@
         if (e.key === "Escape") lightbox.classList.remove("open");
       });
     }
+
+    // 6. Interactive Video Lightbox for Supplementary Videos
+    const videoModal = document.getElementById("video-modal");
+    const videoPlayer = document.getElementById("video-player");
+    const videoCap = document.getElementById("video-caption");
+    const videoDownload = document.getElementById("video-download");
+    const videoClose = document.getElementById("video-close");
+    const speedBtns = document.querySelectorAll("[data-video-speed]");
+    const loopBtn = document.getElementById("video-loop-btn");
+    if (videoModal && videoPlayer) {
+      const closeVideo = () => {
+        videoPlayer.pause();
+        videoModal.classList.remove("open");
+      };
+
+      const setSpeed = (rate) => {
+        videoPlayer.playbackRate = rate;
+        speedBtns.forEach((b) => {
+          b.classList.toggle("active", Number(b.dataset.videoSpeed) === rate);
+        });
+      };
+
+      document.querySelectorAll("[data-video-src]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const src = btn.getAttribute("data-video-src");
+          const cap = btn.getAttribute("data-video-caption") || "";
+          if (!src) return;
+          if (videoPlayer.getAttribute("src") !== src) {
+            videoPlayer.setAttribute("src", src);
+          }
+          if (videoCap) videoCap.textContent = cap;
+          if (videoDownload) videoDownload.setAttribute("href", src);
+          videoPlayer.currentTime = 0;
+          setSpeed(1);
+          videoModal.classList.add("open");
+          videoPlayer.play().catch(() => {});
+        });
+      });
+
+      speedBtns.forEach((b) => {
+        b.addEventListener("click", () => setSpeed(Number(b.dataset.videoSpeed)));
+      });
+
+      if (loopBtn) {
+        loopBtn.addEventListener("click", () => {
+          videoPlayer.loop = !videoPlayer.loop;
+          loopBtn.classList.toggle("active", videoPlayer.loop);
+          loopBtn.setAttribute("aria-pressed", String(videoPlayer.loop));
+        });
+      }
+
+      if (videoClose) videoClose.addEventListener("click", closeVideo);
+      videoModal.addEventListener("click", (e) => {
+        if (e.target === videoModal) closeVideo();
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && videoModal.classList.contains("open")) closeVideo();
+      });
+    }
   });
 })();
