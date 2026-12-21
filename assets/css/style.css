@@ -949,6 +949,19 @@ a:hover {
   color: var(--text);
 }
 
+/* Match Achievements section titles to top interactive stat button colors */
+[data-category="journals"] .section-title {
+  color: #38bdf8;
+}
+
+[data-category="conferences"] .section-title {
+  color: #a78bfa;
+}
+
+[data-category="patents"] .section-title {
+  color: #fb7185;
+}
+
 /* Publication cards */
 .pub-list {
   display: flex;
