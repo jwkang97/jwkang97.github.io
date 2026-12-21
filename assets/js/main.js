@@ -1,16 +1,47 @@
 (() => {
   document.addEventListener("DOMContentLoaded", () => {
-    // 1. Show all news toggle
+    // 1. Show all news interactive arrow toggle
     const newsToggle = document.getElementById("news-toggle");
     if (newsToggle) {
       let expanded = false;
+      const labelEl = newsToggle.querySelector(".news-expand-label");
       newsToggle.addEventListener("click", () => {
         expanded = !expanded;
         document.querySelectorAll(".news-item.extra-news").forEach((el) => {
           el.classList.toggle("is-hidden", !expanded);
         });
-        newsToggle.textContent = expanded ? "Show fewer news" : "Show all news";
+        newsToggle.classList.toggle("expanded", expanded);
+        newsToggle.setAttribute("aria-expanded", String(expanded));
+        if (labelEl) {
+          labelEl.textContent = expanded ? "Show less" : "Show all news";
+        }
       });
+    }
+
+    // 1b. Research Topics & Expertise interactive 2-tab toggle (none active = show both)
+    const researchBtns = document.querySelectorAll(".research-switch-btn[data-research-filter]");
+    const researchSecs = document.querySelectorAll("[data-research-section]");
+    if (researchBtns.length && researchSecs.length) {
+      let activeRes = null;
+      const applyResearchFilter = () => {
+        researchBtns.forEach((btn) => {
+          const on = btn.dataset.researchFilter === activeRes;
+          btn.classList.toggle("active", on);
+          btn.setAttribute("aria-pressed", String(on));
+        });
+        researchSecs.forEach((sec) => {
+          const key = sec.dataset.researchSection;
+          sec.classList.toggle("hidden-section", Boolean(activeRes && activeRes !== key));
+        });
+      };
+      researchBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const next = btn.dataset.researchFilter;
+          activeRes = activeRes === next ? null : next;
+          applyResearchFilter();
+        });
+      });
+      applyResearchFilter();
     }
 
     // 2. Achievements interactive stat-card toggle filters (none active = show all)

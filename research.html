@@ -15,7 +15,7 @@
   <link rel="canonical" href="https://jwkang97.github.io/research.html" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="assets/css/style.css?v=20261221-3" />
+  <link rel="stylesheet" href="assets/css/style.css?v=20261221-4" />
 </head>
 <body>
   <div class="top-accent-bar"></div>
@@ -39,7 +39,40 @@
       <h1 class="page-title">Research</h1>
     </section>
 
-    <section class="research-prose">
+    <div class="research-hero-visual">
+      <img src="assets/img/research_hero.png" alt="Nanophotonic active metasurface light–matter interaction schematic" />
+    </div>
+
+    <div class="research-vision">
+      <p class="research-vision-kicker">Research Philosophy</p>
+      <h2 class="research-vision-title">What I’m Interested In &amp; Pursuing</h2>
+      <p class="research-vision-text">Driven by curiosity and the joy of discovery—exploring light–matter interactions at the nanoscale to push the boundaries of photonic science and expand human horizons.</p>
+    </div>
+
+    <div class="research-switch-grid" role="group" aria-label="Filter research sections">
+      <button class="research-switch-btn" type="button" data-research-filter="topics" aria-pressed="false">
+        <div class="research-switch-left">
+          <span class="research-switch-idx">01</span>
+          <div>
+            <div class="research-switch-title">Research Topics</div>
+            <div class="research-switch-sub">4 core pillars in nanophotonics</div>
+          </div>
+        </div>
+        <span class="research-switch-pill">Topics</span>
+      </button>
+      <button class="research-switch-btn" type="button" data-research-filter="expertise" aria-pressed="false">
+        <div class="research-switch-left">
+          <span class="research-switch-idx">02</span>
+          <div>
+            <div class="research-switch-title">Expertise</div>
+            <div class="research-switch-sub">Simulation, nanofabrication &amp; metrology</div>
+          </div>
+        </div>
+        <span class="research-switch-pill">Skills</span>
+      </button>
+    </div>
+
+    <section class="research-prose" data-research-section="topics">
       <article id="focus-1" class="research-topic">
         <div class="research-topic-head">
           <span class="research-num">1.</span>
@@ -103,7 +136,7 @@
     </section>
 
     <!-- Technical Expertise -->
-    <section class="card" style="margin-top: 2rem;">
+    <section class="card" data-research-section="expertise" style="margin-top: 2rem;">
       <div class="section-header">
         <h2 class="section-title">Technical Expertise</h2>
       </div>
@@ -209,6 +242,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/main.js?v=20261221-2"></script>
+  <script src="assets/js/main.js?v=20261221-4"></script>
 </body>
 </html>
