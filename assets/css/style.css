@@ -110,12 +110,12 @@ a:hover {
 
 .brand-signature {
   display: block;
-  width: 150px;
-  height: 56px;
-  margin: -8px 0;
+  width: 130px;
+  height: 58px;
+  margin: -9px 0;
   background: linear-gradient(120deg, #f8fafc 0%, #38bdf8 62%, #2dd4bf 100%);
-  -webkit-mask: url("../img/signature_mask.png") no-repeat left center / contain;
-  mask: url("../img/signature_mask.png") no-repeat left center / contain;
+  -webkit-mask: url("../img/signature_mask.png?v=20261221") no-repeat left center / contain;
+  mask: url("../img/signature_mask.png?v=20261221") no-repeat left center / contain;
 }
 
 .nav-links {
@@ -1575,9 +1575,9 @@ a:hover {
     padding: 0.7rem 0.95rem 0.6rem;
   }
   .brand-signature {
-    width: 126px;
-    height: 46px;
-    margin: -6px 0;
+    width: 112px;
+    height: 50px;
+    margin: -7px 0;
   }
   .nav-links {
     width: 100%;
