@@ -1,7 +1,54 @@
 /* ==========================================================================
    Jiwon Kang — Personal Academic Website (jwkang97.github.io)
-   Minimal Editorial Photonics Theme · Light & Dark Mode
+   Minimal Editorial Photonics Theme · Dark Mode
    ========================================================================== */
+
+@view-transition {
+  navigation: auto;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.24s;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+::view-transition-old(site-header),
+::view-transition-new(site-header) {
+  animation: none;
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.container {
+  animation: pageEnter 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+  transition: opacity 0.16s ease, transform 0.16s ease;
+}
+
+body.page-leaving .container {
+  opacity: 0;
+  transform: translateY(4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .container {
+    animation: none;
+    transition: none;
+  }
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
+  }
+}
 
 :root {
   --font-sans: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
@@ -83,6 +130,7 @@ a:hover {
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border);
+  view-transition-name: site-header;
 }
 
 .nav-inner {

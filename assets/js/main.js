@@ -214,5 +214,26 @@
         if (e.key === "Escape" && videoModal.classList.contains("open")) closeVideo();
       });
     }
+
+    // 7. Smooth tab transition fallback for browsers without cross-document View Transitions
+    window.addEventListener("pageshow", () => {
+      document.body.classList.remove("page-leaving");
+    });
+
+    const supportsViewTransition = "CSS" in window && CSS.supports("view-transition-name", "site-header");
+    if (!supportsViewTransition) {
+      document.querySelectorAll('a[href]').forEach((a) => {
+        a.addEventListener("click", (e) => {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+          if (a.target === "_blank" || a.hasAttribute("download")) return;
+          const href = a.getAttribute("href");
+          if (!href || href.startsWith("#") || href.startsWith("mailto:") || href.startsWith("http")) return;
+          if (href.endsWith(".pdf") || href.endsWith(".mp4")) return;
+          e.preventDefault();
+          document.body.classList.add("page-leaving");
+          setTimeout(() => { window.location.href = a.href; }, 140);
+        });
+      });
+    }
   });
 })();
