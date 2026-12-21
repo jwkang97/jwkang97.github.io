@@ -3,6 +3,7 @@
   const pageCache = new Map();
   let toastTimer = null;
   let researchShowcaseApi = null;
+  let outsidePointerArmed = false;
 
   function showToast(message) {
     let toast = document.getElementById("toast-banner");
@@ -416,6 +417,10 @@
           }
           card.classList.toggle("hidden-section", !showCard);
         });
+        main.querySelectorAll('[data-category="journals"] .year-group').forEach((grp) => {
+          const hasVisible = grp.querySelector(".pub-card:not(.hidden-section)") !== null;
+          grp.classList.toggle("hidden-section", !hasVisible);
+        });
         updateScrollProgress();
       };
       statBtns.forEach((btn) => {
@@ -666,6 +671,32 @@
     if (document.fonts && document.fonts.ready) {
       document.fonts.ready.then(() => updateNavIndicator(true));
     }
+
+    // Dismiss expanded Research detail view when clicking anywhere outside .showcase-shell
+    document.addEventListener("pointerdown", (e) => {
+      if (e.button !== 0 || !researchShowcaseApi || !researchShowcaseApi.isOpen()) {
+        outsidePointerArmed = false;
+        return;
+      }
+      const insideIgnored = e.target.closest(
+        "#research-detail-view, #lightbox, #video-modal, a, button, input, textarea, select, .project-card"
+      );
+      outsidePointerArmed = !insideIgnored;
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!outsidePointerArmed) return;
+      outsidePointerArmed = false;
+      if (e.button !== 0 || !researchShowcaseApi || !researchShowcaseApi.isOpen()) return;
+      const sel = window.getSelection && window.getSelection();
+      if (sel && sel.toString().trim().length > 0) return;
+      const insideIgnored = e.target.closest(
+        "#research-detail-view, #lightbox, #video-modal, a, button, input, textarea, select, .project-card"
+      );
+      if (!insideIgnored) {
+        researchShowcaseApi.close({ updateHash: true, scroll: false });
+      }
+    });
 
     // Delegate internal link clicks for instant zero-flash transitions
     document.addEventListener("click", (e) => {

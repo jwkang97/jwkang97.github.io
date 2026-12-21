@@ -993,7 +993,7 @@ a:hover {
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-lg);
   padding: 1.45rem 1.65rem 1.5rem;
-  box-shadow: var(--shadow-md);
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.56), 0 0 0 1px rgba(56, 189, 248, 0.14);
   animation: showcaseFadeIn 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
@@ -1040,6 +1040,35 @@ a:hover {
 .showcase-back-btn:hover svg,
 .showcase-bottom-back:hover svg {
   transform: translateX(-3px);
+}
+
+.showcase-topbar-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.showcase-close-x {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: rgba(15, 23, 42, 0.72);
+  color: var(--text-muted);
+  font-size: 1.15rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease, transform 0.16s ease;
+}
+
+.showcase-close-x:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+  transform: scale(1.05);
 }
 
 .showcase-topic-pills {
@@ -1597,17 +1626,90 @@ a:hover {
   color: var(--text);
 }
 
-/* Match Achievements section titles to top interactive stat button colors */
-[data-category="journals"] .section-title {
-  color: #38bdf8;
+/* Match Achievements section titles & year group headers to top interactive stat button colors */
+[data-category="journals"] {
+  --cat-accent: #38bdf8;
+  --cat-soft: rgba(56, 189, 248, 0.13);
+  --cat-border: rgba(56, 189, 248, 0.32);
 }
 
-[data-category="conferences"] .section-title {
-  color: #a78bfa;
+[data-category="conferences"] {
+  --cat-accent: #a78bfa;
+  --cat-soft: rgba(167, 139, 250, 0.13);
+  --cat-border: rgba(167, 139, 250, 0.32);
 }
 
+[data-category="patents"] {
+  --cat-accent: #fb7185;
+  --cat-soft: rgba(251, 113, 133, 0.13);
+  --cat-border: rgba(251, 113, 133, 0.32);
+}
+
+[data-category="journals"] .section-title,
+[data-category="conferences"] .section-title,
 [data-category="patents"] .section-title {
-  color: #fb7185;
+  color: var(--cat-accent);
+}
+
+/* Unified Year Grouping (Articles, Presentations, Patents) */
+.year-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.year-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.year-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.78rem;
+}
+
+.year-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.2rem 0.74rem;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  font-variant-numeric: tabular-nums;
+  color: var(--cat-accent, var(--accent));
+  background: var(--cat-soft, var(--accent-soft));
+  border: 1px solid var(--cat-border, rgba(56, 189, 248, 0.3));
+  flex-shrink: 0;
+}
+
+.year-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, var(--cat-border, var(--border-strong)) 0%, rgba(148, 163, 184, 0.08) 100%);
+}
+
+.year-items-list {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding-left: 1.15rem;
+  margin-left: 0.45rem;
+  border-left: 1.5px solid var(--border-strong);
+}
+
+[data-category="conferences"] .venue-badge {
+  background: rgba(167, 139, 250, 0.13);
+  color: #c4b5fd;
+}
+
+.venue-badge.patent-badge {
+  background: rgba(251, 113, 133, 0.13);
+  color: #fda4af;
 }
 
 /* Publication cards */
@@ -2051,36 +2153,41 @@ a:hover {
   color: var(--accent);
 }
 
-/* Conference / Proceedings structured list */
+/* Conference / Proceedings & Patents year-grouped items */
 .conf-list {
   display: flex;
   flex-direction: column;
 }
 
 .conf-item {
-  display: grid;
-  grid-template-columns: 62px minmax(0, 1fr);
-  gap: 1.15rem;
-  padding: 1.1rem 0;
-  border-bottom: 1px solid var(--border);
-  align-items: start;
+  position: relative;
+  padding: 0.92rem 0;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.conf-item::before {
+  content: "";
+  position: absolute;
+  left: -1.43rem;
+  top: 1.32rem;
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--cat-accent, var(--accent));
+  box-shadow: 0 0 0 3px var(--surface);
 }
 
 .conf-item:first-child {
-  padding-top: 0.25rem;
+  padding-top: 0.15rem;
+}
+
+.conf-item:first-child::before {
+  top: 0.55rem;
 }
 
 .conf-item:last-child {
   border-bottom: none;
-  padding-bottom: 0.15rem;
-}
-
-.conf-year {
-  font-size: 0.94rem;
-  font-weight: 700;
-  color: var(--text-muted);
-  font-variant-numeric: tabular-nums;
-  padding-top: 0.15rem;
+  padding-bottom: 0.1rem;
 }
 
 .conf-meta {
@@ -2861,9 +2968,15 @@ main.container.spa-enter {
   .stat-num {
     font-size: 1.5rem;
   }
-  .conf-item {
-    grid-template-columns: 1fr;
-    gap: 0.35rem;
+  .year-stack {
+    gap: 1.45rem;
+  }
+  .year-items-list {
+    padding-left: 0.95rem;
+    margin-left: 0.25rem;
+  }
+  .conf-item::before {
+    left: -1.23rem;
   }
   .entry-head {
     grid-template-columns: 1fr;
