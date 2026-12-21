@@ -2,6 +2,7 @@
   // Prefetch cache for zero-flash SPA-like tab navigation
   const pageCache = new Map();
   let toastTimer = null;
+  let researchShowcaseApi = null;
 
   function showToast(message) {
     let toast = document.getElementById("toast-banner");
@@ -146,8 +147,17 @@
       });
       document.addEventListener("keydown", (e) => {
         if (e.key === "Escape") {
-          if (lightbox) lightbox.classList.remove("open");
-          if (videoModal.classList.contains("open")) closeVideo();
+          if (lightbox && lightbox.classList.contains("open")) {
+            lightbox.classList.remove("open");
+            return;
+          }
+          if (videoModal.classList.contains("open")) {
+            closeVideo();
+            return;
+          }
+          if (researchShowcaseApi && researchShowcaseApi.isOpen()) {
+            researchShowcaseApi.close({ updateHash: true, scroll: false });
+          }
         }
       });
     }
@@ -159,7 +169,7 @@
     if (revealObserver) revealObserver.disconnect();
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const targets = root.querySelectorAll(
-      ".card, .pub-card, .research-topic, .award-card, .research-hero-visual, .research-vision, .research-switch-grid, .stats-strip"
+      ".card, .pub-card, .project-card, .award-card, .research-vision, .research-switch-grid, .stats-strip"
     );
     if (reduced || !("IntersectionObserver" in window)) return;
 
@@ -214,8 +224,10 @@
     }
 
     // 2. Research Topics & Expertise 2-tab toggle (none active = show both)
+    researchShowcaseApi = null;
     const researchBtns = main.querySelectorAll(".research-switch-btn[data-research-filter]");
     const researchSecs = main.querySelectorAll("[data-research-section]");
+    let ensureTopicsVisible = () => {};
     if (researchBtns.length && researchSecs.length) {
       let activeRes = null;
       const applyResearchFilter = () => {
@@ -230,6 +242,12 @@
         });
         updateScrollProgress();
       };
+      ensureTopicsVisible = () => {
+        if (activeRes === "expertise") {
+          activeRes = null;
+          applyResearchFilter();
+        }
+      };
       researchBtns.forEach((btn) => {
         btn.addEventListener("click", () => {
           const next = btn.dataset.researchFilter;
@@ -238,6 +256,135 @@
         });
       });
       applyResearchFilter();
+    }
+
+    // 2b. Research 2x2 Card Grid <-> Split Detail Showcase
+    const gridView = main.querySelector("#research-grid-view");
+    const detailView = main.querySelector("#research-detail-view");
+    const showcaseWrap = main.querySelector(".research-showcase-wrap");
+    if (gridView && detailView) {
+      const panels = detailView.querySelectorAll(".showcase-panel[data-topic-panel]");
+      const pillBtns = detailView.querySelectorAll(".showcase-pill-btn[data-open-topic]");
+
+      const scrollShowcaseIntoView = (behavior = "smooth", force = false) => {
+        if (!showcaseWrap) return;
+        const headerEl = document.querySelector(".site-header");
+        const headerOffset = (headerEl ? headerEl.offsetHeight : 68) + 16;
+        const rect = showcaseWrap.getBoundingClientRect();
+        if (force || rect.top < headerOffset - 8 || rect.top > window.innerHeight * 0.52) {
+          const top = Math.max(0, rect.top + window.scrollY - headerOffset);
+          window.scrollTo({ top, behavior });
+        }
+      };
+
+      const openTopic = (topicId, opts = {}) => {
+        const {
+          updateHash = true,
+          pushHash = false,
+          scroll = true,
+          forceScroll = false,
+          scrollBehavior = "smooth",
+        } = opts;
+        const targetPanel = detailView.querySelector(`.showcase-panel[data-topic-panel="${topicId}"]`);
+        if (!targetPanel) return false;
+
+        ensureTopicsVisible();
+        const wasOpen = !detailView.classList.contains("is-hidden");
+        gridView.classList.add("is-hidden");
+        detailView.classList.remove("is-hidden");
+
+        panels.forEach((p) => {
+          const match = p.dataset.topicPanel === topicId;
+          p.classList.toggle("is-hidden", !match);
+          if (match) {
+            p.style.animation = "none";
+            void p.offsetWidth;
+            p.style.animation = "";
+          }
+        });
+
+        pillBtns.forEach((b) => {
+          const active = b.dataset.openTopic === topicId;
+          b.classList.toggle("active", active);
+          b.setAttribute("aria-selected", String(active));
+        });
+
+        if (updateHash) {
+          const nextHash = `#${topicId}`;
+          if (window.location.hash !== nextHash) {
+            try {
+              if (pushHash && !wasOpen) {
+                history.pushState({ href: window.location.pathname + window.location.search + nextHash }, "", nextHash);
+              } else {
+                history.replaceState(history.state, "", nextHash);
+              }
+            } catch {}
+          }
+        }
+
+        if (scroll) scrollShowcaseIntoView(scrollBehavior, forceScroll);
+        updateScrollProgress();
+        return true;
+      };
+
+      const closeTopic = (opts = {}) => {
+        const { updateHash = true, scroll = false } = opts;
+        if (detailView.classList.contains("is-hidden")) return;
+
+        detailView.classList.add("is-hidden");
+        gridView.classList.remove("is-hidden");
+        gridView.style.animation = "none";
+        void gridView.offsetWidth;
+        gridView.style.animation = "";
+
+        if (updateHash && /^#focus-[1-4]$/.test(window.location.hash)) {
+          try {
+            history.replaceState(history.state, "", window.location.pathname + window.location.search);
+          } catch {}
+        }
+
+        if (scroll) scrollShowcaseIntoView("smooth", true);
+        updateScrollProgress();
+      };
+
+      main.querySelectorAll(".project-card[data-open-topic]").forEach((card) => {
+        const id = card.dataset.openTopic;
+        card.addEventListener("click", () => openTopic(id, { updateHash: true, pushHash: true, scroll: true }));
+        card.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            openTopic(id, { updateHash: true, pushHash: true, scroll: true });
+          }
+        });
+      });
+
+      pillBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          openTopic(btn.dataset.openTopic, { updateHash: true, pushHash: false, scroll: false });
+        });
+      });
+
+      detailView.querySelectorAll("[data-close-topic]").forEach((btn) => {
+        const isBottom = btn.classList.contains("showcase-bottom-back");
+        btn.addEventListener("click", () => closeTopic({ updateHash: true, scroll: isBottom }));
+      });
+
+      researchShowcaseApi = {
+        isOpen: () => !detailView.classList.contains("is-hidden"),
+        open: openTopic,
+        close: closeTopic,
+      };
+
+      if (/^#focus-[1-4]$/.test(window.location.hash)) {
+        const initId = window.location.hash.slice(1);
+        openTopic(initId, {
+          updateHash: false,
+          scroll: true,
+          forceScroll: true,
+          scrollBehavior: "instant",
+        });
+        requestAnimationFrame(() => scrollShowcaseIntoView("instant", true));
+      }
     }
 
     // 3. Achievements 5-stat toggle filters (none active = show all)
@@ -424,6 +571,21 @@
     const nextKey = normalizePageKey(urlObj);
 
     if (currentKey === nextKey) {
+      if (researchShowcaseApi) {
+        if (/^#focus-[1-4]$/.test(urlObj.hash)) {
+          researchShowcaseApi.open(urlObj.hash.slice(1), {
+            updateHash: pushHistory,
+            pushHash: pushHistory,
+            scroll: true,
+          });
+          return;
+        }
+        if (!urlObj.hash && researchShowcaseApi.isOpen()) {
+          researchShowcaseApi.close({ updateHash: pushHistory, scroll: false });
+          window.scrollTo({ top: 0, behavior: "smooth" });
+          return;
+        }
+      }
       if (urlObj.hash) {
         const target = document.querySelector(urlObj.hash);
         if (target) target.scrollIntoView({ behavior: "smooth" });
@@ -462,18 +624,18 @@
       }
       syncActiveNav(urlObj);
 
-      if (urlObj.hash) {
+      initPageInteractions();
+
+      if (urlObj.hash && !/^#focus-[1-4]$/.test(urlObj.hash)) {
         const anchor = document.querySelector(urlObj.hash);
         if (anchor) {
           anchor.scrollIntoView({ behavior: "instant" });
         } else {
           window.scrollTo(0, 0);
         }
-      } else {
+      } else if (!urlObj.hash) {
         window.scrollTo(0, 0);
       }
-
-      initPageInteractions();
 
       // Send virtual pageview to Google Analytics / Google Tag
       if (typeof window.gtag === "function") {
@@ -528,6 +690,15 @@
 
     window.addEventListener("popstate", () => {
       navigateTo(window.location.href, false);
+    });
+
+    window.addEventListener("hashchange", () => {
+      if (!researchShowcaseApi) return;
+      if (/^#focus-[1-4]$/.test(window.location.hash)) {
+        researchShowcaseApi.open(window.location.hash.slice(1), { updateHash: false, scroll: true });
+      } else if (!window.location.hash && researchShowcaseApi.isOpen()) {
+        researchShowcaseApi.close({ updateHash: false, scroll: false });
+      }
     });
   });
 })();

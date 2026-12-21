@@ -17,7 +17,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="assets/css/style.css?v=20261221-10" />
+  <link rel="stylesheet" href="assets/css/style.css?v=20261221-11" />
 </head>
 <body>
   <div class="top-accent-bar"></div>
@@ -41,10 +41,6 @@
       <h1 class="page-title">Research</h1>
     </section>
 
-    <div class="research-hero-visual">
-      <img src="assets/img/research_hero.png?v=20261221-2" alt="Electrically tunable BTO active metasurface modulation schematic" />
-    </div>
-
     <div class="research-vision">
       <p class="research-vision-kicker">Research Philosophy</p>
       <h2 class="research-vision-title">What I’m Interested In &amp; Pursuing</h2>
@@ -57,7 +53,7 @@
           <span class="research-switch-idx">01</span>
           <div>
             <div class="research-switch-title">Research Topics</div>
-            <div class="research-switch-sub">4 core pillars in nanophotonics</div>
+            <div class="research-switch-sub">4 core pillars · Click any card for details</div>
           </div>
         </div>
         <span class="research-switch-pill">Topics</span>
@@ -74,87 +70,485 @@
       </button>
     </div>
 
-    <section class="research-prose" data-research-section="topics">
-      <article id="focus-1" class="research-topic">
-        <div class="research-topic-visual" data-lightbox data-caption="1. Electrically Tunable Active Metasurfaces — Dynamic mid-infrared wavefront and phase modulation">
-          <img src="assets/img/research/topic_1_metasurfaces.jpg?v=20261221-3" alt="Electrically tunable active metasurfaces illustration" loading="lazy" />
-        </div>
-        <div class="research-topic-content">
-          <div class="research-topic-head">
-            <span class="research-num">1.</span>
-            <h2 class="research-heading">Electrically Tunable Active Metasurfaces</h2>
+    <section class="research-showcase-wrap" data-research-section="topics">
+      <!-- 2x2 Interactive Card Grid -->
+      <div id="research-grid-view" class="project-grid-2x2">
+        <!-- Card 1 -->
+        <article class="project-card" role="button" tabindex="0" data-open-topic="focus-1" aria-label="Explore Electrically Tunable Active Metasurfaces">
+          <div class="project-card-media">
+            <img src="assets/img/research/topic_1_metasurfaces.jpg?v=20261221-3" alt="Electrically Tunable Active Metasurfaces" />
+            <span class="project-card-num">01</span>
           </div>
-          <p class="research-body">
-            Dynamic control of light is essential for next-generation reconfigurable optics, wavefront engineering, and coherent sensing. My research develops electrically tunable active nanophotonic platforms—harnessing the Pockels effect in BaTiO₃ or graphene plasmonics—to achieve precise, high-efficiency modulation of light across the mid-infrared spectral regime.
-          </p>
-          <p class="research-refs">
-            Related works:
-            <a href="https://doi.org/10.1002/advs.77550" target="_blank" rel="noopener">Advanced Science (2026)</a> ·
-            <a href="https://doi.org/10.1021/acsphotonics.6c01514" target="_blank" rel="noopener">ACS Photonics (2026, Front Cover)</a>
-          </p>
-        </div>
-      </article>
+          <div class="project-card-body">
+            <div>
+              <span class="project-card-kicker">Active Nanophotonics</span>
+              <h3 class="project-card-title">Electrically Tunable Active Metasurfaces</h3>
+              <p class="project-card-tagline">Dynamic electrical control of mid-infrared light harnessing Pockels electro-optics or graphene plasmonics.</p>
+            </div>
+            <div class="project-card-footer">
+              <span class="project-explore-cta">Explore Details <span class="project-explore-arrow" aria-hidden="true">&rarr;</span></span>
+              <span class="project-pub-count">2 Linked Papers</span>
+            </div>
+          </div>
+        </article>
 
-      <article id="focus-2" class="research-topic">
-        <div class="research-topic-visual" data-lightbox data-caption="2. From Design to Realization — Inverse design, cleanroom nanofabrication, and optical metrology">
-          <img src="assets/img/research/topic_2_end2end.jpg?v=20261221-3" alt="End-to-end nanophotonics workflow illustration" loading="lazy" />
-        </div>
-        <div class="research-topic-content">
-          <div class="research-topic-head">
-            <span class="research-num">2.</span>
-            <h2 class="research-heading">From Design to Realization</h2>
+        <!-- Card 2 -->
+        <article class="project-card" role="button" tabindex="0" data-open-topic="focus-2" aria-label="Explore From Design to Realization">
+          <div class="project-card-media">
+            <img src="assets/img/research/topic_2_end2end.jpg?v=20261221-3" alt="From Design to Realization" />
+            <span class="project-card-num">02</span>
           </div>
-          <p class="research-body">
-            <strong>End-to-end nanophotonics:</strong> Bridging the gap between theoretical optical performance and physical hardware requires an integrated engineering workflow. I combine algorithmic and AI-driven inverse design (FDTD, FEM, RCWA, and deep learning) with cleanroom nanofabrication and precision optical metrology to translate conceptual nanophotonic architectures into experimentally verified, practical devices.
-          </p>
-          <p class="research-refs">
-            Related works:
-            <a href="https://doi.org/10.1016/j.nantod.2023.101968" target="_blank" rel="noopener">Nano Today (2023)</a> ·
-            <a href="https://doi.org/10.1002/advs.202304310" target="_blank" rel="noopener">Advanced Science (2023)</a> ·
-            <a href="https://doi.org/10.1088/2040-8986/ad5dcc" target="_blank" rel="noopener">Journal of Optics (2024)</a>
-          </p>
-        </div>
-      </article>
+          <div class="project-card-body">
+            <div>
+              <span class="project-card-kicker">End-to-End Nanophotonics</span>
+              <h3 class="project-card-title">From Design to Realization</h3>
+              <p class="project-card-tagline">Bridging algorithmic and AI-driven inverse design, cleanroom nanofabrication, and precision optical metrology.</p>
+            </div>
+            <div class="project-card-footer">
+              <span class="project-explore-cta">Explore Details <span class="project-explore-arrow" aria-hidden="true">&rarr;</span></span>
+              <span class="project-pub-count">3 Linked Papers</span>
+            </div>
+          </div>
+        </article>
 
-      <article id="focus-3" class="research-topic">
-        <div class="research-topic-visual" data-lightbox data-caption="3. Multifunctional Nanophotonic Devices — Biosensing, artificial vision, and subwavelength spectral routing">
-          <img src="assets/img/research/topic_3_multifunctional.jpg?v=20261221-3" alt="Multifunctional nanophotonic devices illustration" loading="lazy" />
-        </div>
-        <div class="research-topic-content">
-          <div class="research-topic-head">
-            <span class="research-num">3.</span>
-            <h2 class="research-heading">Multifunctional Nanophotonic Devices</h2>
+        <!-- Card 3 -->
+        <article class="project-card" role="button" tabindex="0" data-open-topic="focus-3" aria-label="Explore Multifunctional Nanophotonic Devices">
+          <div class="project-card-media">
+            <img src="assets/img/research/topic_3_multifunctional.jpg?v=20261221-3" alt="Multifunctional Nanophotonic Devices" />
+            <span class="project-card-num">03</span>
           </div>
-          <p class="research-body">
-            The demonstration of compact, scalable optical devices for real-world applications lies at the core of applied nanophotonics. My work spans label-free nanophotonic biosensors capable of quantifying nanoscale bioparticles under standard bright-field microscopy, bio-inspired artificial vision systems for enhanced camouflage breaking under diverse illumination, and subwavelength spectral routing architectures for next-generation imaging and sensing systems.
-          </p>
-          <p class="research-refs">
-            Related works:
-            <a href="https://doi.org/10.1126/sciadv.adp2809" target="_blank" rel="noopener">Science Advances (2024, Front Cover)</a> ·
-            <a href="https://doi.org/10.1002/adma.202110003" target="_blank" rel="noopener">Advanced Materials (2022, Front Cover)</a> ·
-            <a href="https://doi.org/10.3390/nano13020319" target="_blank" rel="noopener">Nanomaterials (2023)</a>
-          </p>
-        </div>
-      </article>
+          <div class="project-card-body">
+            <div>
+              <span class="project-card-kicker">Applied Photonic Systems</span>
+              <h3 class="project-card-title">Multifunctional Nanophotonic Devices</h3>
+              <p class="project-card-tagline">Compact, scalable optical devices from label-free biosensors to bio-inspired artificial vision and subwavelength color routers.</p>
+            </div>
+            <div class="project-card-footer">
+              <span class="project-explore-cta">Explore Details <span class="project-explore-arrow" aria-hidden="true">&rarr;</span></span>
+              <span class="project-pub-count">5 Linked Papers</span>
+            </div>
+          </div>
+        </article>
 
-      <article id="focus-4" class="research-topic">
-        <div class="research-topic-visual" data-lightbox data-caption="4. Pioneering Advanced Optical Materials — Broadband anisotropic characterization from UV to infrared">
-          <img src="assets/img/research/topic_4_materials.jpg?v=20261221-3" alt="Broadband anisotropic optical material characterization illustration" loading="lazy" />
-        </div>
-        <div class="research-topic-content">
-          <div class="research-topic-head">
-            <span class="research-num">4.</span>
-            <h2 class="research-heading">Pioneering Advanced Optical Materials</h2>
+        <!-- Card 4 -->
+        <article class="project-card" role="button" tabindex="0" data-open-topic="focus-4" aria-label="Explore Pioneering Advanced Optical Materials">
+          <div class="project-card-media">
+            <img src="assets/img/research/topic_4_materials.jpg?v=20261221-3" alt="Pioneering Advanced Optical Materials" />
+            <span class="project-card-num">04</span>
           </div>
-          <p class="research-body">
-            Characterization of broadband and anisotropic optical properties in emerging functional materials from ultraviolet to infrared provides the physical foundation for novel photonic technologies. By establishing accurate, intrinsic complex refractive indices and optical dispersion models—such as tetragonal barium titanate via Mueller-matrix spectroscopic ellipsometry—this research unlocks the reliable engineering realization of next-generation active photonic devices.
-          </p>
-          <p class="research-refs">
-            Related works:
-            <a href="https://doi.org/10.1021/acsphotonics.6c01514" target="_blank" rel="noopener">ACS Photonics (2026, Front Cover)</a>
-          </p>
+          <div class="project-card-body">
+            <div>
+              <span class="project-card-kicker">Broadband Optical Metrology</span>
+              <h3 class="project-card-title">Pioneering Advanced Optical Materials</h3>
+              <p class="project-card-tagline">Establishing intrinsic anisotropic complex refractive indices of emerging functional materials from UV to infrared.</p>
+            </div>
+            <div class="project-card-footer">
+              <span class="project-explore-cta">Explore Details <span class="project-explore-arrow" aria-hidden="true">&rarr;</span></span>
+              <span class="project-pub-count">1 Paper · Open DB</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Interactive Split Detail View -->
+      <div id="research-detail-view" class="showcase-shell is-hidden">
+        <div class="showcase-topbar">
+          <button class="showcase-back-btn" type="button" data-close-topic>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+            <span>Back to Research Topics</span>
+          </button>
+          <div class="showcase-topic-pills" role="tablist" aria-label="Switch research topic">
+            <button class="showcase-pill-btn" type="button" data-open-topic="focus-1">01</button>
+            <button class="showcase-pill-btn" type="button" data-open-topic="focus-2">02</button>
+            <button class="showcase-pill-btn" type="button" data-open-topic="focus-3">03</button>
+            <button class="showcase-pill-btn" type="button" data-open-topic="focus-4">04</button>
+          </div>
         </div>
-      </article>
+
+        <!-- Detail 1 -->
+        <article class="showcase-panel is-hidden" data-topic-panel="focus-1">
+          <div class="showcase-split">
+            <div class="showcase-main">
+              <div class="showcase-hero-img" data-lightbox data-caption="01. Electrically Tunable Active Metasurfaces — Dynamic mid-infrared wavefront and phase modulation">
+                <img src="assets/img/research/topic_1_metasurfaces.jpg?v=20261221-3" alt="Electrically Tunable Active Metasurfaces" />
+              </div>
+              <span class="showcase-badge">01 · Active Nanophotonics</span>
+              <h2 class="showcase-title">Electrically Tunable Active Metasurfaces</h2>
+              <p class="showcase-desc">
+                Dynamic control of light is essential for next-generation reconfigurable optics, wavefront engineering, and coherent sensing. My research develops electrically tunable active nanophotonic platforms—harnessing the Pockels effect in BaTiO₃ or graphene plasmonics—to achieve precise, high-efficiency modulation of light across the mid-infrared spectral regime.
+              </p>
+              <div class="showcase-block">
+                <h3 class="showcase-subhead">Scope &amp; Approach</h3>
+                <ul class="showcase-list">
+                  <li>Electro-optic and plasmonic active metasurface architectures for dynamic mid-infrared amplitude, phase, and wavefront modulation.</li>
+                  <li>Physics-grounded coupled-mode analysis and co-optimization of optical resonance quality factor and electrical driving efficiency.</li>
+                  <li>Experimental free-space mid-infrared characterization using quantum cascade lasers (QCLs) and phase-sensitive interferometry.</li>
+                </ul>
+              </div>
+            </div>
+
+            <aside class="showcase-sidebar">
+              <div class="showcase-meta-box">
+                <h3 class="showcase-side-label">Research Overview</h3>
+                <div class="showcase-meta-row">
+                  <span class="showcase-meta-key">Material Platforms</span>
+                  <span class="showcase-meta-val">BaTiO₃ (Pockels) · Graphene Plasmonics</span>
+                </div>
+                <div class="showcase-meta-row">
+                  <span class="showcase-meta-key">Spectral Regime</span>
+                  <span class="showcase-meta-val">Mid-Infrared (Free-Space Optics)</span>
+                </div>
+              </div>
+
+              <div class="linked-pubs-wrap">
+                <div class="linked-pubs-header">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+                  <span>Linked Publications (2)</span>
+                </div>
+
+                <div class="linked-pub-card">
+                  <div class="linked-pub-badges">
+                    <span class="venue-badge">ACS Photonics</span>
+                    <span class="year-tag">2026</span>
+                    <span class="first-badge">First Author</span>
+                    <span class="award-badge">Front Cover</span>
+                  </div>
+                  <h4 class="linked-pub-title">
+                    <a href="https://doi.org/10.1021/acsphotonics.6c01514" target="_blank" rel="noopener">Broadband optical characterization of tetragonal barium titanate by Mueller-matrix spectroscopic ellipsometry</a>
+                  </h4>
+                  <p class="linked-pub-authors"><strong>J. Kang</strong><sup>†</sup>, N. Hong<sup>†</sup>, C. M. Yi, et al., H. A. Atwater<sup>*</sup>, M. S. Jang<sup>*</sup></p>
+                  <div class="linked-pub-actions">
+                    <a class="linked-read-btn" href="https://doi.org/10.1021/acsphotonics.6c01514" target="_blank" rel="noopener">Read Paper &nearr;</a>
+                    <a class="action-chip" href="assets/pdf/papers/2026_ACSPhotonics_Kang.pdf" target="_blank" rel="noopener">PDF</a>
+                    <a class="action-chip" href="assets/pdf/papers/2026_ACSPhotonics_Kang_SI.pdf" target="_blank" rel="noopener">SI</a>
+                    <a class="action-chip" href="https://youtu.be/hsA8BlX6tz8" target="_blank" rel="noopener">Talk</a>
+                  </div>
+                </div>
+
+                <div class="linked-pub-card">
+                  <div class="linked-pub-badges">
+                    <span class="venue-badge">Advanced Science</span>
+                    <span class="year-tag">2026</span>
+                  </div>
+                  <h4 class="linked-pub-title">
+                    <a href="https://doi.org/10.1002/advs.77550" target="_blank" rel="noopener">Electrically tunable graphene-metal hybrid metasurfaces for high-efficiency, broadband mid-infrared transmission modulation</a>
+                  </h4>
+                  <p class="linked-pub-authors">H. Ha<sup>†</sup>, J. Kong<sup>†</sup>, J. Kim, <strong>J. Kang</strong>, M. S. Jang<sup>*</sup></p>
+                  <div class="linked-pub-actions">
+                    <a class="linked-read-btn" href="https://doi.org/10.1002/advs.77550" target="_blank" rel="noopener">Read Paper &nearr;</a>
+                    <a class="action-chip" href="assets/pdf/papers/2026_AdvSci_Ha.pdf" target="_blank" rel="noopener">PDF</a>
+                    <a class="action-chip" href="assets/pdf/papers/2026_AdvSci_Ha_SI.pdf" target="_blank" rel="noopener">SI</a>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </article>
+
+        <!-- Detail 2 -->
+        <article class="showcase-panel is-hidden" data-topic-panel="focus-2">
+          <div class="showcase-split">
+            <div class="showcase-main">
+              <div class="showcase-hero-img" data-lightbox data-caption="02. From Design to Realization — Inverse design, cleanroom nanofabrication, and optical metrology">
+                <img src="assets/img/research/topic_2_end2end.jpg?v=20261221-3" alt="From Design to Realization" />
+              </div>
+              <span class="showcase-badge">02 · End-to-End Nanophotonics</span>
+              <h2 class="showcase-title">From Design to Realization</h2>
+              <p class="showcase-desc">
+                <strong>End-to-end nanophotonics:</strong> Bridging the gap between theoretical optical performance and physical hardware requires an integrated engineering workflow. I combine algorithmic and AI-driven inverse design (FDTD, FEM, RCWA, and deep learning) with cleanroom nanofabrication and precision optical metrology to translate conceptual nanophotonic architectures into experimentally verified, practical devices.
+              </p>
+              <div class="showcase-block">
+                <h3 class="showcase-subhead">Scope &amp; Approach</h3>
+                <ul class="showcase-list">
+                  <li>Full-wave electromagnetic modeling (FDTD, RCWA, FEM) integrated with evolutionary/gradient inverse design and deep-learning inference.</li>
+                  <li>Cleanroom nanofabrication encompassing E-beam lithography with proximity effect correction (PEC), thin-film deposition, and dry/wet etching.</li>
+                  <li>Automated optical and electro-optic measurement setups validating wafer-scale fabricated devices against theoretical predictions.</li>
+                </ul>
+              </div>
+            </div>
+
+            <aside class="showcase-sidebar">
+              <div class="showcase-meta-box">
+                <h3 class="showcase-side-label">Research Overview</h3>
+                <div class="showcase-meta-row">
+                  <span class="showcase-meta-key">Computational Tools</span>
+                  <span class="showcase-meta-val">FDTD · RCWA · FEM · Deep Learning</span>
+                </div>
+                <div class="showcase-meta-row">
+                  <span class="showcase-meta-key">Hardware Realization</span>
+                  <span class="showcase-meta-val">EBL (PEC) · Cleanroom Fab · Metrology</span>
+                </div>
+              </div>
+
+              <div class="linked-pubs-wrap">
+                <div class="linked-pubs-header">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+                  <span>Linked Publications (3)</span>
+                </div>
+
+                <div class="linked-pub-card">
+                  <div class="linked-pub-badges">
+                    <span class="venue-badge">Nano Today</span>
+                    <span class="year-tag">2023</span>
+                    <span class="first-badge">First Author</span>
+                  </div>
+                  <h4 class="linked-pub-title">
+                    <a href="https://doi.org/10.1016/j.nantod.2023.101968" target="_blank" rel="noopener">DeepGT: deep learning-based quantification of nanosized bioparticles in bright-field micrographs of Gires–Tournois biosensor</a>
+                  </h4>
+                  <p class="linked-pub-authors"><strong>J. Kang</strong><sup>†</sup>, Y. J. Yoo<sup>†</sup>, J.-H. Park<sup>†</sup>, et al., H.-G. Jeon<sup>*</sup>, Y. M. Song<sup>*</sup></p>
+                  <div class="linked-pub-actions">
+                    <a class="linked-read-btn" href="https://doi.org/10.1016/j.nantod.2023.101968" target="_blank" rel="noopener">Read Paper &nearr;</a>
+                    <a class="action-chip" href="assets/pdf/papers/2023_NanoToday_Kang.pdf" target="_blank" rel="noopener">PDF</a>
+                    <a class="action-chip" href="assets/pdf/papers/2023_NanoToday_Kang_SI.pdf" target="_blank" rel="noopener">SI</a>
+                    <button class="action-chip action-chip-video" type="button" data-video-src="assets/video/2023_NanoToday_Kang_SV.mp4" data-video-caption="Supplementary Video — DeepGT: deep learning-based quantification of nanosized bioparticles (Nano Today, 2023)">
+                      <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                      Video
+                    </button>
+                  </div>
+                </div>
+
+                <div class="linked-pub-card">
+                  <div class="linked-pub-badges">
+                    <span class="venue-badge">Advanced Science</span>
+                    <span class="year-tag">2023</span>
+                  </div>
+                  <h4 class="linked-pub-title">
+                    <a href="https://doi.org/10.1002/advs.202304310" target="_blank" rel="noopener">Full-control and switching of optical Fano resonance by continuum state engineering</a>
+                  </h4>
+                  <p class="linked-pub-authors">J. H. Ko<sup>†</sup>, J.-H. Park<sup>*</sup>, Y. J. Yoo<sup>†</sup>, S. Chang, <strong>J. Kang</strong>, et al., Y. M. Song<sup>*</sup></p>
+                  <div class="linked-pub-actions">
+                    <a class="linked-read-btn" href="https://doi.org/10.1002/advs.202304310" target="_blank" rel="noopener">Read Paper &nearr;</a>
+                    <a class="action-chip" href="assets/pdf/papers/2023_AdvSci_Ko.pdf" target="_blank" rel="noopener">PDF</a>
+                    <a class="action-chip" href="assets/pdf/papers/2023_AdvSci_Ko_SI.pdf" target="_blank" rel="noopener">SI</a>
+                  </div>
+                </div>
+
+                <div class="linked-pub-card">
+                  <div class="linked-pub-badges">
+                    <span class="venue-badge">Journal of Optics</span>
+                    <span class="year-tag">2024</span>
+                  </div>
+                  <h4 class="linked-pub-title">
+                    <a href="https://doi.org/10.1088/2040-8986/ad5dcc" target="_blank" rel="noopener">Towards subwavelength pixels: nanophotonic color routers for ultra-compact high-efficiency CMOS image sensors</a>
+                  </h4>
+                  <p class="linked-pub-authors">C. Park<sup>†</sup>, S. Lee<sup>†</sup>, T. Lee, <strong>J. Kang</strong>, et al., H. Chung<sup>*</sup>, M. S. Jang<sup>*</sup></p>
+                  <div class="linked-pub-actions">
+                    <a class="linked-read-btn" href="https://doi.org/10.1088/2040-8986/ad5dcc" target="_blank" rel="noopener">Read Paper &nearr;</a>
+                    <a class="action-chip" href="assets/pdf/papers/2024_JOpt_Park.pdf" target="_blank" rel="noopener">PDF</a>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </article>
+
+        <!-- Detail 3 -->
+        <article class="showcase-panel is-hidden" data-topic-panel="focus-3">
+          <div class="showcase-split">
+            <div class="showcase-main">
+              <div class="showcase-hero-img" data-lightbox data-caption="03. Multifunctional Nanophotonic Devices — Biosensing, artificial vision, and subwavelength spectral routing">
+                <img src="assets/img/research/topic_3_multifunctional.jpg?v=20261221-3" alt="Multifunctional Nanophotonic Devices" />
+              </div>
+              <span class="showcase-badge">03 · Applied Photonic Systems</span>
+              <h2 class="showcase-title">Multifunctional Nanophotonic Devices</h2>
+              <p class="showcase-desc">
+                The demonstration of compact, scalable optical devices for real-world applications lies at the core of applied nanophotonics. My work spans label-free nanophotonic biosensors capable of quantifying nanoscale bioparticles under standard bright-field microscopy, bio-inspired artificial vision systems for enhanced camouflage breaking under diverse illumination, and subwavelength spectral routing architectures for next-generation imaging and sensing systems.
+              </p>
+              <div class="showcase-block">
+                <h3 class="showcase-subhead">Scope &amp; Approach</h3>
+                <ul class="showcase-list">
+                  <li>Slow-light and Gires–Tournois resonant thin-film cavities enabling ultrasensitive, label-free colorimetric detection of viral bioparticles.</li>
+                  <li>Bio-inspired artificial vision integrating slit apertures and patterned reflectors with hemispherical photodetector arrays.</li>
+                  <li>Subwavelength nanophotonic color routers overcoming absorptive filter losses in next-generation CMOS image sensors.</li>
+                </ul>
+              </div>
+            </div>
+
+            <aside class="showcase-sidebar">
+              <div class="showcase-meta-box">
+                <h3 class="showcase-side-label">Research Overview</h3>
+                <div class="showcase-meta-row">
+                  <span class="showcase-meta-key">Application Domains</span>
+                  <span class="showcase-meta-val">Biosensing · Artificial Vision · Imaging</span>
+                </div>
+                <div class="showcase-meta-row">
+                  <span class="showcase-meta-key">Recognition</span>
+                  <span class="showcase-meta-val">2 Journal Front Covers · 1 Registered Patent</span>
+                </div>
+              </div>
+
+              <div class="linked-pubs-wrap">
+                <div class="linked-pubs-header">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+                  <span>Linked Publications (5)</span>
+                </div>
+
+                <div class="linked-pub-card">
+                  <div class="linked-pub-badges">
+                    <span class="venue-badge">Science Advances</span>
+                    <span class="year-tag">2024</span>
+                    <span class="award-badge">Front Cover</span>
+                  </div>
+                  <h4 class="linked-pub-title">
+                    <a href="https://doi.org/10.1126/sciadv.adp2809" target="_blank" rel="noopener">Feline eye-inspired artificial vision for enhanced camouflage breaking under diverse light conditions</a>
+                  </h4>
+                  <p class="linked-pub-authors">M. S. Kim<sup>†</sup>, M. S. Kim<sup>*</sup>, M. Lee<sup>†</sup>, ..., <strong>J. Kang</strong>, ..., Y. M. Song<sup>*</sup></p>
+                  <div class="linked-pub-actions">
+                    <a class="linked-read-btn" href="https://doi.org/10.1126/sciadv.adp2809" target="_blank" rel="noopener">Read Paper &nearr;</a>
+                    <a class="action-chip" href="assets/pdf/papers/2024_SciAdv_Kim.pdf" target="_blank" rel="noopener">PDF</a>
+                    <a class="action-chip" href="assets/pdf/papers/2024_SciAdv_Kim_SI.pdf" target="_blank" rel="noopener">SI</a>
+                  </div>
+                </div>
+
+                <div class="linked-pub-card">
+                  <div class="linked-pub-badges">
+                    <span class="venue-badge">Journal of Optics</span>
+                    <span class="year-tag">2024</span>
+                  </div>
+                  <h4 class="linked-pub-title">
+                    <a href="https://doi.org/10.1088/2040-8986/ad5dcc" target="_blank" rel="noopener">Towards subwavelength pixels: nanophotonic color routers for ultra-compact high-efficiency CMOS image sensors</a>
+                  </h4>
+                  <p class="linked-pub-authors">C. Park<sup>†</sup>, S. Lee<sup>†</sup>, T. Lee, <strong>J. Kang</strong>, et al., H. Chung<sup>*</sup>, M. S. Jang<sup>*</sup></p>
+                  <div class="linked-pub-actions">
+                    <a class="linked-read-btn" href="https://doi.org/10.1088/2040-8986/ad5dcc" target="_blank" rel="noopener">Read Paper &nearr;</a>
+                    <a class="action-chip" href="assets/pdf/papers/2024_JOpt_Park.pdf" target="_blank" rel="noopener">PDF</a>
+                  </div>
+                </div>
+
+                <div class="linked-pub-card">
+                  <div class="linked-pub-badges">
+                    <span class="venue-badge">Nano Today</span>
+                    <span class="year-tag">2023</span>
+                    <span class="first-badge">First Author</span>
+                  </div>
+                  <h4 class="linked-pub-title">
+                    <a href="https://doi.org/10.1016/j.nantod.2023.101968" target="_blank" rel="noopener">DeepGT: deep learning-based quantification of nanosized bioparticles in bright-field micrographs of Gires–Tournois biosensor</a>
+                  </h4>
+                  <p class="linked-pub-authors"><strong>J. Kang</strong><sup>†</sup>, Y. J. Yoo<sup>†</sup>, J.-H. Park<sup>†</sup>, et al., Y. M. Song<sup>*</sup></p>
+                  <div class="linked-pub-actions">
+                    <a class="linked-read-btn" href="https://doi.org/10.1016/j.nantod.2023.101968" target="_blank" rel="noopener">Read Paper &nearr;</a>
+                    <a class="action-chip" href="assets/pdf/papers/2023_NanoToday_Kang.pdf" target="_blank" rel="noopener">PDF</a>
+                    <a class="action-chip" href="assets/pdf/papers/2023_NanoToday_Kang_SI.pdf" target="_blank" rel="noopener">SI</a>
+                    <button class="action-chip action-chip-video" type="button" data-video-src="assets/video/2023_NanoToday_Kang_SV.mp4" data-video-caption="Supplementary Video — DeepGT: deep learning-based quantification of nanosized bioparticles (Nano Today, 2023)">
+                      <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                      Video
+                    </button>
+                  </div>
+                </div>
+
+                <div class="linked-pub-card">
+                  <div class="linked-pub-badges">
+                    <span class="venue-badge">Nanomaterials</span>
+                    <span class="year-tag">2023</span>
+                    <span class="first-badge">First Author</span>
+                  </div>
+                  <h4 class="linked-pub-title">
+                    <a href="https://doi.org/10.3390/nano13020319" target="_blank" rel="noopener">Trilayered Gires–Tournois resonator with ultrasensitive slow-light condition for colorimetric detection of bioparticles</a>
+                  </h4>
+                  <p class="linked-pub-authors"><strong>J. Kang</strong><sup>†</sup>, Y. J. Yoo<sup>†</sup>, J. H. Ko, A. A. Mahmud, Y. M. Song<sup>*</sup></p>
+                  <div class="linked-pub-actions">
+                    <a class="linked-read-btn" href="https://doi.org/10.3390/nano13020319" target="_blank" rel="noopener">Read Paper &nearr;</a>
+                    <a class="action-chip" href="assets/pdf/papers/2023_Nanomaterials_Kang.pdf" target="_blank" rel="noopener">PDF</a>
+                    <a class="action-chip" href="assets/pdf/papers/2023_Nanomaterials_Kang_SI.pdf" target="_blank" rel="noopener">SI</a>
+                  </div>
+                </div>
+
+                <div class="linked-pub-card">
+                  <div class="linked-pub-badges">
+                    <span class="venue-badge">Advanced Materials</span>
+                    <span class="year-tag">2022</span>
+                    <span class="award-badge">Front Cover</span>
+                  </div>
+                  <h4 class="linked-pub-title">
+                    <a href="https://doi.org/10.1002/adma.202110003" target="_blank" rel="noopener">Gires–Tournois immunoassay platform for label-free bright-field imaging and facile quantification of bioparticles</a>
+                  </h4>
+                  <p class="linked-pub-authors">Y. J. Yoo<sup>†</sup>, J. H. Ko<sup>†</sup>, G. J. Lee, <strong>J. Kang</strong>, et al., Y. M. Song<sup>*</sup></p>
+                  <div class="linked-pub-actions">
+                    <a class="linked-read-btn" href="https://doi.org/10.1002/adma.202110003" target="_blank" rel="noopener">Read Paper &nearr;</a>
+                    <a class="action-chip" href="assets/pdf/papers/2022_AdvMater_Yoo.pdf" target="_blank" rel="noopener">PDF</a>
+                    <a class="action-chip" href="assets/pdf/papers/2022_AdvMater_Yoo_SI.pdf" target="_blank" rel="noopener">SI</a>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </article>
+
+        <!-- Detail 4 -->
+        <article class="showcase-panel is-hidden" data-topic-panel="focus-4">
+          <div class="showcase-split">
+            <div class="showcase-main">
+              <div class="showcase-hero-img" data-lightbox data-caption="04. Pioneering Advanced Optical Materials — Broadband anisotropic characterization from UV to infrared">
+                <img src="assets/img/research/topic_4_materials.jpg?v=20261221-3" alt="Pioneering Advanced Optical Materials" />
+              </div>
+              <span class="showcase-badge">04 · Broadband Optical Metrology</span>
+              <h2 class="showcase-title">Pioneering Advanced Optical Materials</h2>
+              <p class="showcase-desc">
+                Characterization of broadband and anisotropic optical properties in emerging functional materials from ultraviolet to infrared provides the physical foundation for novel photonic technologies. By establishing accurate, intrinsic complex refractive indices and optical dispersion models—such as tetragonal barium titanate via Mueller-matrix spectroscopic ellipsometry—this research unlocks the reliable engineering realization of next-generation active photonic devices.
+              </p>
+              <div class="showcase-block">
+                <h3 class="showcase-subhead">Scope &amp; Approach</h3>
+                <ul class="showcase-list">
+                  <li>Reflection and transmission Mueller-matrix spectroscopic ellipsometry spanning ultraviolet, visible, near-infrared, and far-infrared wavelengths.</li>
+                  <li>Kramers–Kronig-consistent physical dispersion modeling of uniaxial/anisotropic single crystals (ordinary <em>n</em><sub>o</sub> and extraordinary <em>n</em><sub>e</sub>) and functional thin films.</li>
+                  <li>Public dissemination of benchmark refractive-index datasets enabling reliable simulation and design of active photonic hardware.</li>
+                </ul>
+              </div>
+            </div>
+
+            <aside class="showcase-sidebar">
+              <div class="showcase-meta-box">
+                <h3 class="showcase-side-label">Research Overview</h3>
+                <div class="showcase-meta-row">
+                  <span class="showcase-meta-key">Spectral Span</span>
+                  <span class="showcase-meta-val">Ultraviolet (UV) to Far-Infrared (FIR)</span>
+                </div>
+                <div class="showcase-meta-row">
+                  <span class="showcase-meta-key">Open Optical Data</span>
+                  <span class="showcase-meta-val">Indexed on RefractiveIndex.INFO (<em>n</em><sub>o</sub>, <em>n</em><sub>e</sub>)</span>
+                </div>
+              </div>
+
+              <div class="linked-pubs-wrap">
+                <div class="linked-pubs-header">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+                  <span>Linked Publications (1)</span>
+                </div>
+
+                <div class="linked-pub-card">
+                  <div class="linked-pub-badges">
+                    <span class="venue-badge">ACS Photonics</span>
+                    <span class="year-tag">2026</span>
+                    <span class="first-badge">First Author</span>
+                    <span class="award-badge">Front Cover</span>
+                  </div>
+                  <h4 class="linked-pub-title">
+                    <a href="https://doi.org/10.1021/acsphotonics.6c01514" target="_blank" rel="noopener">Broadband optical characterization of tetragonal barium titanate by Mueller-matrix spectroscopic ellipsometry</a>
+                  </h4>
+                  <p class="linked-pub-authors"><strong>J. Kang</strong><sup>†</sup>, N. Hong<sup>†</sup>, C. M. Yi, et al., H. A. Atwater<sup>*</sup>, M. S. Jang<sup>*</sup></p>
+                  <div class="linked-pub-actions">
+                    <a class="linked-read-btn" href="https://doi.org/10.1021/acsphotonics.6c01514" target="_blank" rel="noopener">Read Paper &nearr;</a>
+                    <a class="action-chip" href="assets/pdf/papers/2026_ACSPhotonics_Kang.pdf" target="_blank" rel="noopener">PDF</a>
+                    <a class="action-chip" href="assets/pdf/papers/2026_ACSPhotonics_Kang_SI.pdf" target="_blank" rel="noopener">SI</a>
+                    <span class="ri-group">
+                      <span class="ri-label">DB:</span>
+                      <a class="ri-link" href="https://refractiveindex.info/?shelf=main&book=BaTiO3&page=Kang-o" target="_blank" rel="noopener"><em>n</em><sub>o</sub></a>
+                      <a class="ri-link" href="https://refractiveindex.info/?shelf=main&book=BaTiO3&page=Kang-e" target="_blank" rel="noopener"><em>n</em><sub>e</sub></a>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </article>
+
+        <div class="showcase-bottombar">
+          <button class="showcase-bottom-back" type="button" data-close-topic>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+            <span>Back to All Research Topics</span>
+          </button>
+        </div>
+      </div>
     </section>
 
     <!-- Technical Expertise -->
@@ -340,6 +734,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/main.js?v=20261221-8"></script>
+  <script src="assets/js/main.js?v=20261221-11"></script>
 </body>
 </html>
