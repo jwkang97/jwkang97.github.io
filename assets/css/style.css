@@ -93,6 +93,13 @@ body, h1, h2, h3, h4, p, a, button, span, li {
 body {
   margin: 0;
   background-color: var(--bg);
+  background-image:
+    radial-gradient(ellipse 75% 42% at 50% -8%, rgba(56, 189, 248, 0.085) 0%, transparent 65%),
+    radial-gradient(ellipse 50% 35% at 88% 12%, rgba(45, 212, 191, 0.045) 0%, transparent 60%),
+    linear-gradient(to right, rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+  background-attachment: fixed;
   color: var(--text);
   line-height: 1.68;
   font-size: 16.5px;
@@ -100,15 +107,28 @@ body {
   transition: background-color 0.22s ease, color 0.22s ease;
 }
 
-/* Signature photonics spectrum hairline */
+/* Signature photonics spectrum hairline + live scroll progress */
 .top-accent-bar {
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
   height: 3px;
-  background: linear-gradient(90deg, #0f4c81 0%, #0ea5e9 50%, #14b8a6 100%);
+  background: rgba(56, 189, 248, 0.16);
   z-index: 120;
+  overflow: hidden;
+}
+
+.top-accent-bar::after {
+  content: "";
+  display: block;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, #0284c7 0%, #38bdf8 55%, #2dd4bf 100%);
+  transform-origin: left center;
+  transform: scaleX(var(--scroll-progress, 0.18));
+  transition: transform 0.12s ease-out;
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.55);
 }
 
 a {
@@ -167,30 +187,68 @@ a:hover {
 }
 
 .nav-links {
+  position: relative;
   display: flex;
   align-items: center;
-  gap: 0.28rem;
-  flex-wrap: wrap;
+  gap: 0.2rem;
+  flex-wrap: nowrap;
+}
+
+.nav-indicator {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  border: 1px solid rgba(56, 189, 248, 0.24);
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0;
+  transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), width 0.34s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease;
 }
 
 .nav-links a {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.36rem;
   color: var(--text-secondary);
-  font-size: 0.98rem;
+  font-size: 0.92rem;
   font-weight: 500;
-  padding: 0.44rem 0.82rem;
+  padding: 0.42rem 0.72rem;
   border-radius: 999px;
+  white-space: nowrap;
   transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.nav-icon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  opacity: 0.72;
+  transition: opacity 0.16s ease, transform 0.18s ease;
 }
 
 .nav-links a:hover {
   color: var(--text);
-  background: var(--surface-subtle);
+  background: rgba(30, 41, 59, 0.65);
+}
+
+.nav-links a:hover .nav-icon,
+.nav-links a.active .nav-icon {
+  opacity: 1;
 }
 
 .nav-links a.active {
   color: var(--accent);
   background: var(--accent-soft);
   font-weight: 600;
+}
+
+.nav-links.has-indicator a.active {
+  background: transparent;
 }
 
 .theme-btn {
@@ -417,6 +475,33 @@ a:hover {
   color: transparent;
   padding-bottom: 1px;
   border-bottom: 1.5px solid rgba(56, 189, 248, 0.45);
+}
+
+.hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.48rem;
+  margin-top: 1.15rem;
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.28rem 0.72rem;
+  border-radius: 999px;
+  font-size: 0.79rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: rgba(30, 41, 59, 0.65);
+  border: 1px solid var(--border-strong);
+  transition: transform 0.18s ease, border-color 0.18s ease, color 0.18s ease, background-color 0.18s ease;
+}
+
+.hero-tag:hover {
+  color: var(--accent);
+  border-color: rgba(56, 189, 248, 0.5);
+  background: var(--accent-soft);
+  transform: translateY(-1.5px);
 }
 
 .hero-actions {
@@ -1347,6 +1432,85 @@ a:hover {
   gap: 0.9rem;
 }
 
+/* Vertical Editorial Timeline (CV Education / Experience / Teaching) */
+.section-title-with-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.section-title-icon {
+  width: 21px;
+  height: 21px;
+  color: var(--accent);
+  flex-shrink: 0;
+  opacity: 0.92;
+}
+
+.timeline-list {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.45rem;
+  padding-left: 1.55rem;
+}
+
+.timeline-list::before {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 6px;
+  bottom: 6px;
+  width: 1.5px;
+  background: linear-gradient(180deg, var(--accent) 0%, var(--border-strong) 35%, var(--border) 100%);
+}
+
+.timeline-item {
+  position: relative;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -1.55rem;
+  top: 0.34rem;
+  width: 11px;
+  height: 11px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 2px solid var(--border-strong);
+  box-shadow: 0 0 0 3px var(--surface);
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.timeline-item:first-child::before,
+.timeline-item.is-current::before {
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--surface), 0 0 12px rgba(56, 189, 248, 0.55);
+}
+
+.timeline-item:hover::before {
+  border-color: var(--accent);
+  background: var(--accent);
+  transform: scale(1.16);
+}
+
+.timeline-date {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  letter-spacing: 0.01em;
+  margin-bottom: 0.22rem;
+}
+
+.timeline-item:first-child .timeline-date,
+.timeline-item.is-current .timeline-date {
+  color: var(--accent);
+}
+
 .entry-row {
   padding-bottom: 0.9rem;
   border-bottom: 1px solid var(--border);
@@ -1963,6 +2127,74 @@ a:hover {
   display: none !important;
 }
 
+/* Scroll Reveal & SPA Transitions */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.48s cubic-bezier(0.22, 1, 0.36, 1), transform 0.48s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+main.container.spa-exit {
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+main.container.spa-enter {
+  animation: pageEnter 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Floating Toast Notification */
+.toast-banner {
+  position: fixed;
+  left: 50%;
+  bottom: 1.75rem;
+  transform: translate(-50%, 16px);
+  z-index: 260;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.62rem 1.1rem;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(56, 189, 248, 0.38);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(56, 189, 248, 0.12);
+  color: var(--text);
+  font-size: 0.85rem;
+  font-weight: 600;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.22s ease, transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.toast-banner.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+.toast-check {
+  color: var(--teal);
+  flex-shrink: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-item {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .nav-indicator {
+    transition: none;
+  }
+}
+
 /* Responsive */
 @media (max-width: 760px) {
   body {
@@ -2000,6 +2232,16 @@ a:hover {
     font-size: 0.78rem;
     white-space: nowrap;
     flex-shrink: 0;
+  }
+  .nav-icon {
+    display: none;
+  }
+  .hero-tags {
+    gap: 0.38rem;
+  }
+  .hero-tag {
+    font-size: 0.74rem;
+    padding: 0.24rem 0.62rem;
   }
   .card {
     padding: 1.35rem 1.1rem;
