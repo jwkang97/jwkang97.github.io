@@ -1,7 +1,7 @@
-# Jiwon Kang — Personal Academic Website (`v1.0`)
+# Jiwon Kang — Personal Academic Website (`v1.0.1`)
 
 - **Live Website**: [https://jwkang97.github.io](https://jwkang97.github.io)
-- **Current Release**: **`v1.0`** (`2026-12-21`, Git tag `v1.0`, backup branch `backup-v1.0`)
+- **Current Release**: **`v1.0.1`** (`2026-12-22`, Git tag `v1.0.1`; baseline snapshot `v1.0` / `backup-v1.0`)
 - **Author**: **Jiwon Kang** (Ph.D. Candidate, School of Electrical Engineering, KAIST — [JLAB Nano Optics](https://janglab.org/team.html))
 
 ---

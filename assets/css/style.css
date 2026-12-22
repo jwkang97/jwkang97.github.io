@@ -2153,6 +2153,16 @@ a:hover {
   color: var(--accent);
 }
 
+.entry-title a.accent-link {
+  color: var(--accent);
+}
+
+.entry-title a.accent-link:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* Conference / Proceedings & Patents year-grouped items */
 .conf-list {
   display: flex;

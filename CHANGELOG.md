@@ -2,6 +2,11 @@
 
 All notable releases of **Jiwon Kang's Personal Academic Website** ([https://jwkang97.github.io](https://jwkang97.github.io)) are documented in this file.
 
+## [v1.0.1] — 2026-12-22
+### Added
+- **`CV` Teaching Experience**: Linked `EE204 Electromagnetics I` in `cv.html` and `CV_2701` PDF to the official KAIST EE204 lecture video ([YouTube](https://www.youtube.com/watch?v=kVmcN9f6zrk)).
+- **`Research` Technical Expertise & `CV_2701` PDF**: Added `Focused Ion Beam (FIB)` under *Patterning & Lithography* and `Atomic Layer Deposition (ALD)` under *Deposition & Thermal Processing*.
+
 ## [v1.0] — 2026-12-21
 ### Official Baseline Release
 - **6-Page Dark Photonics Architecture**: `Main` (`index.html`), `CV` (`cv.html`), `Research` (`research.html`), `Achievements` (`achievements.html`), `Honors` (`honors.html`), and `Contact` (`contact.html`) with custom handwritten signature branding and zero-flash SPA prefetch transitions.
